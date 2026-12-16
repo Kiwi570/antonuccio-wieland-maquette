@@ -55,7 +55,8 @@ export default (c) => html`
   </div>
   <figure class="riviera riviera--contact" data-visuel>
     <svg viewBox="0 0 400 240" data-fx="trace" role="img" aria-label="${c.s('accueil.appel.schema')}">
-      <path class="riviera-lac" d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240 L 0 240 Z"/>
+      <defs><pattern id="hachure-lac-c" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 H8" class="riviera-hachure"/></pattern><clipPath id="clip-lac-c"><path d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240 L 0 240 Z"/></clipPath></defs>
+        <rect class="riviera-lac" x="0" y="100" width="400" height="140" fill="url(#hachure-lac-c)" clip-path="url(#clip-lac-c)"/>
       <path class="riviera-rive" data-fx-trait d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240"/>
       <text class="riviera-lac-nom" x="96" y="196">Léman</text>
       <circle class="riviera-bureau" cx="130" cy="124" r="7"/>

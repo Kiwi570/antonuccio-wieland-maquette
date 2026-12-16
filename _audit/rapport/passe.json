@@ -1,13 +1,13 @@
 {
- "id": "20261216-185237-complet",
- "date": "2026-12-16T18:12:19.371Z",
- "date_locale": "2026-12-16T19:12:19+01:00",
+ "id": "20261216-202429-complet",
+ "date": "2026-12-16T19:44:02.795Z",
+ "date_locale": "2026-12-16T20:44:02+01:00",
  "niveau": "complet",
  "pages": "toutes",
  "etapes": "toutes",
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 14,
+ "aRegarder": 15,
  "nonLances": 1,
  "manquants": 0,
  "statut": "complet"

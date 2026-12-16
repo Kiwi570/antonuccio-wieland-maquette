@@ -2,7 +2,7 @@
   "nom": "Antonuccio Wieland Architectes",
   "adresse": "https://antonuccio-wieland-maquette.vercel.app",
   "siteActuel": "www.aw-ar.ch",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "projets", "bureau", "visualisations", "contact"],
   "actionEntete": { "page": "contact", "ancre": "ecrire" },

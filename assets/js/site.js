@@ -1,7 +1,7 @@
 /* Effets propres à Antonuccio Wieland Architectes. Le socle gère l'ouverture, le voile, l'en-tête, les apparitions
    et la bibliothèque d'effets (lignes, cascade, rideau, parallaxe, zoom, trace) posés par attributs dans les pages.
    Ici : la table de maquettes (moment de l'accueil), l'intro, et les petites animations marquées data-effet. */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -12,7 +12,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const table = { angle: -26, vitesse: 0, demo: true, el: null, scene: null, t0: 0 };
 
 /* Transformation écrite directement sur la table (une variable héritée ferait recalculer chacune des 120 faces). */
-function poserAngle(a) { table.angle = a; if (table.el) table.el.style.transform = `translateY(6%) rotateX(56deg) rotateZ(${a.toFixed(2)}deg)`; }
+function poserAngle(a) { table.angle = a; if (table.el) table.el.style.transform = `rotateX(54deg) rotateZ(${a.toFixed(2)}deg)`; }
 
 function initTable() {
   const scene = $('[data-table]');
@@ -82,6 +82,15 @@ function initTable() {
       f('mo').textContent = p.mo;
       f('base').textContent = p.base;
       f('lien').setAttribute('href', p.lien);
+      const bloc = f('photoBloc');
+      if (bloc) {
+        bloc.hidden = !p.photo;
+        if (p.photo) {
+          let img = $('img', bloc);
+          if (!img) { img = document.createElement('img'); img.width = 320; img.height = 240; bloc.appendChild(img); }
+          img.src = p.photo.src; img.alt = p.photo.alt; img.style.objectPosition = p.photo.cadrage;
+        }
+      }
       fiche.classList.remove('change');
     }, 220);
   };
@@ -101,6 +110,24 @@ function initTable() {
     });
     if (meilleur) choisir(meilleur.dataset.vol);
   });
+  /* Survol (souris) : une étiquette suit le pointeur avec le code, le nom et la surface du volume. */
+  const etiq = $('[data-etiquette]'), cadre = scene.closest('.table-cadre');
+  if (etiq && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let survole = null;
+    scene.addEventListener('pointermove', (e) => {
+      if (tire && bouge) { etiq.hidden = true; return; }
+      const v = e.target.closest('.vol');
+      if (!v || v.classList.contains('est-ecarte')) { etiq.hidden = true; survole = null; return; }
+      if (v !== survole) {
+        survole = v; const p = parId[v.dataset.vol];
+        $('[data-e="code"]', etiq).textContent = p.code; $('[data-e="titre"]', etiq).textContent = `${p.titre}, ${p.commune}`; $('[data-e="sp"]', etiq).textContent = p.sp;
+      }
+      const r = cadre.getBoundingClientRect();
+      etiq.hidden = false;
+      etiq.style.transform = `translate(${Math.round(e.clientX - r.left + 16)}px, ${Math.round(e.clientY - r.top + 18)}px)`;
+    });
+    scene.addEventListener('pointerleave', () => { etiq.hidden = true; survole = null; });
+  }
   $$('[data-choix]').forEach((b) => b.addEventListener('click', () => {
     arreterDemo();
     const liste = visibles(); const k = liste.findIndex((v) => v.classList.contains('est-choisi'));
@@ -240,6 +267,34 @@ function pageProjets() {
     courant = cible;
     bloc.style.setProperty('--part', (cible / tout).toFixed(3));
   }));
+  /* Tri : plus récents (année puis code) ou plus grands (surface). */
+  const liste = $('.p-liste');
+  $$('[data-tri]').forEach((b) => b.addEventListener('click', () => {
+    $$('[data-tri]').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    const cle = b.dataset.tri;
+    const tries = [...fiches].sort((a, z) => cle === 'sp' ? Number(z.dataset.sp) - Number(a.dataset.sp) : Number(z.dataset.annee) - Number(a.dataset.annee) || z.dataset.ordre.localeCompare(a.dataset.ordre));
+    tries.forEach((f) => liste.appendChild(f));
+    if (gsap) gsap.fromTo(tries.filter((f) => !f.hidden), { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.02, clearProps: 'opacity' });
+    window.ScrollTrigger?.refresh();
+  }));
+  /* Aperçu au survol (souris) : la photo du projet suit le pointeur le long de l'index. */
+  const ap = $('[data-apercu-fenetre]');
+  if (ap && gsap && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const vx = gsap.quickTo(ap, 'x', { duration: 0.35, ease: 'power3' }), vy = gsap.quickTo(ap, 'y', { duration: 0.35, ease: 'power3' });
+    let img = null;
+    fiches.forEach((f) => {
+      const ligne = $('summary', f);
+      ligne.addEventListener('pointerenter', () => {
+        if (!f.dataset.apercu || f.open) { ap.hidden = true; return; }
+        if (!img) { img = document.createElement('img'); img.alt = ''; ap.appendChild(img); }
+        img.src = f.dataset.apercu; ap.hidden = false;
+        gsap.fromTo(ap, { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, overwrite: 'auto' });
+      });
+      ligne.addEventListener('pointerleave', () => { ap.hidden = true; });
+      ligne.addEventListener('click', () => { ap.hidden = true; });
+    });
+    liste.addEventListener('pointermove', (e) => { vx(e.clientX + 24); vy(e.clientY - 120); });
+  }
   /* Lien direct vers une fiche : elle s'ouvre sans transition et revient à l'écran. */
   const ouvrir = () => {
     const id = decodeURIComponent(location.hash.slice(1));
@@ -317,9 +372,12 @@ function pageVisualisations() {
   const montrer = (n) => {
     i = (n + liens.length) % liens.length;
     const src = $('img', liens[i]);
-    if (!img) { img = document.createElement('img'); $('[data-vis-cadre]', fen).prepend(img); }
-    img.src = (src.currentSrc || src.src).replace(/-(\d+)\.webp$/, (m, w) => (Number(w) < 1280 ? '-1280.webp' : m));
-    img.onerror = () => { img.onerror = null; img.src = src.currentSrc || src.src; };
+    if (!img) { const boite = document.createElement('span'); boite.className = 'vis-boite'; img = document.createElement('img'); boite.appendChild(img); $('[data-vis-cadre]', fen).prepend(boite); }
+    /* La plus grande variante annoncée par la vignette. */
+    const grande = (src.getAttribute('srcset') || '').split(',').map((x) => x.trim().split(/\s+/)).filter((x) => x[0]).sort((a, z) => parseInt(z[1]) - parseInt(a[1]))[0];
+    img.src = grande ? grande[0] : (src.currentSrc || src.src);
+    $('.vis-boite .tuiles', fen)?.remove();
+    tuilesSur(img.parentElement, { pas: 7, etiquette: false })();
     img.alt = liens[i].getAttribute('aria-label') || ''; leg.textContent = `${i + 1} / ${liens.length} · ${img.alt}`;
     history.replaceState(null, '', `#image-${i + 1}`);
   };

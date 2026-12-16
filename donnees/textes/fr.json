@@ -234,7 +234,11 @@
     "dessinsTexte": "Plans, coupes et façades au trait rouge sur fond gris : les dessins accompagnent chaque projet, du concours au chantier.",
     "statut": "Statut",
     "environ": "env.",
-    "cote": "{cote} m de côté"
+    "cote": "{cote} m de côté",
+    "trier": "Trier les projets",
+    "recents": "Plus récents",
+    "grands": "Plus grands",
+    "reference": "en pointillé, la caserne de Marly (7 845 m²), le plus grand projet"
   },
   "bureau": {
     "surtitre": "Le bureau",
@@ -296,7 +300,8 @@
     "planAlt": "Schéma de Vevey : le bureau passe de la rue du Centre à la Place de l'Ancien-Port",
     "fin": "Rencontrer le bureau",
     "finTexte": "Un premier échange permet de voir si l'étude de faisabilité est utile.",
-    "finAction": "Prendre contact"
+    "finAction": "Prendre contact",
+    "equipeTexte": "Quatre architectes formés à l'EPFL, à l'ULB et à l'ETHZ."
   },
   "visualisations": {
     "surtitre": "Visualisations",

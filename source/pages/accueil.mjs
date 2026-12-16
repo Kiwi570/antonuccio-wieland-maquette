@@ -1,7 +1,7 @@
 /* Accueil : la table des vingt projets (moment, dans l'ouverture), trois réalisations, le métier, les concours,
    les visualisations, les chantiers en cours, les associés, l'appel final. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { photo, nombre, unDecimal, dispositionTable } from '../gabarits/outils.mjs';
+import { photo, nombre, unDecimal, dispositionTable, PHOTOS, variante } from '../gabarits/outils.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'buga-facade-1280.webp' };
 
@@ -10,7 +10,9 @@ const joursDepuis = (iso) => Math.max(0, Math.floor((Date.now() - Date.parse(iso
 
 function fiche(c, p) {
   const sp = `${nombre(p.sp)} m²`;
+  const v = PHOTOS[p.id] ? variante(c, PHOTOS[p.id][0], 320) : null;
   return html`<div class="fiche" data-fiche aria-live="polite">
+    <figure class="fiche-photo" data-f="photoBloc"${v ? '' : brut(' hidden')}>${v ? html`<img data-f="photo" src="${v.src}" alt="${v.alt}" width="320" height="240" style="object-position:${v.cadrage}" loading="lazy" decoding="async">` : ''}</figure>
     <p class="fiche-code"><span data-f="code">${p.code}</span><span class="fiche-prix" data-f="prix"${p.prix ? '' : brut(' hidden')}>${p.prix || ''}</span></p>
     <p class="fiche-titre" data-f="titre">${p.titre}</p>
     <p class="fiche-lieu" data-f="lieu">${p.commune} · ${p.annees}</p>
@@ -28,7 +30,7 @@ function table(c) {
   const projets = c.donnees.projets;
   const { volumes, largeur, profondeur } = dispositionTable(projets);
   const babl = projets.find((p) => p.id === 'babl');
-  const donneesJson = JSON.stringify(projets.map((p) => ({ ...p, base: c.s('accueil.table.base', { sp: nombre(p.sp), cote: unDecimal(Math.sqrt(p.sp)) }), lien: c.url('projets', `p-${p.id}`), sp: `${nombre(p.sp)} m²`, vb: p.vb ? `${nombre(p.vb)} m³` : '' }))).replace(/</g, '\\u003c');
+  const donneesJson = JSON.stringify(projets.map((p) => ({ ...p, photo: PHOTOS[p.id] ? variante(c, PHOTOS[p.id][0], 320) : null, base: c.s('accueil.table.base', { sp: nombre(p.sp), cote: unDecimal(Math.sqrt(p.sp)) }), lien: c.url('projets', `p-${p.id}`), sp: `${nombre(p.sp)} m²`, vb: p.vb ? `${nombre(p.vb)} m³` : '' }))).replace(/</g, '\\u003c');
   return html`<section class="ecran table-section" id="debut" data-moment>
   <div class="table-texte">
     <p class="surtitre">${c.t('accueil.table.surtitre')}</p>
@@ -50,19 +52,19 @@ function table(c) {
     <div class="table-outils">
       <div class="filtres" role="group" aria-label="${c.s('accueil.table.filtres')}">
         <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">${c.t('accueil.table.tous')} <span>20</span></button>
-        <button type="button" class="filtre" data-filtre="realisation" aria-pressed="false">${c.t('accueil.table.realisations')} <span>13</span></button>
-        <button type="button" class="filtre" data-filtre="concours" aria-pressed="false">${c.t('accueil.table.concours')} <span>7</span></button>
-        <button type="button" class="filtre" data-filtre="en-cours" aria-pressed="false">${c.t('accueil.table.encours')} <span>2</span></button>
+        <button type="button" class="filtre" data-filtre="realisation" aria-pressed="false"><i class="leg leg--r" aria-hidden="true"></i>${c.t('accueil.table.realisations')} <span>13</span></button>
+        <button type="button" class="filtre" data-filtre="concours" aria-pressed="false"><i class="leg leg--c" aria-hidden="true"></i>${c.t('accueil.table.concours')} <span>7</span></button>
+        <button type="button" class="filtre" data-filtre="en-cours" aria-pressed="false"><i class="leg leg--e" aria-hidden="true"></i>${c.t('accueil.table.encours')} <span>2</span></button>
       </div>
       <div class="tourner">
-        <button type="button" class="tourner-b" data-tourner="-1" aria-label="${c.s('accueil.table.gauche')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7H4V3M4.6 7A8 8 0 1 1 4 12"/></svg></button>
-        <span class="glisser">${c.t('accueil.table.glisser')}</span>
         <button type="button" class="tourner-b tourner-b--texte" data-choix="-1" aria-label="${c.s('accueil.table.precedent')}">‹</button>
-        <button type="button" class="tourner-b tourner-b--texte" data-choix="1" aria-label="${c.s('accueil.table.suivant')}">›</button>
+        <button type="button" class="tourner-b" data-tourner="-1" aria-label="${c.s('accueil.table.gauche')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7H4V3M4.6 7A8 8 0 1 1 4 12"/></svg></button>
         <button type="button" class="tourner-b" data-tourner="1" aria-label="${c.s('accueil.table.droite')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h4V3M19.4 7A8 8 0 1 0 20 12"/></svg></button>
+        <button type="button" class="tourner-b tourner-b--texte" data-choix="1" aria-label="${c.s('accueil.table.suivant')}">›</button>
       </div>
     </div>
-    <p class="table-legende masque-ecran-tres-bas"><span class="leg leg--r"></span>${c.t('accueil.table.realisations')} <span class="leg leg--c"></span>${c.t('accueil.table.concours')} <span class="leg leg--e"></span>${c.t('accueil.table.encours')} · ${c.t('accueil.table.legende')}</p>
+    <p class="table-legende"><span class="glisser">${c.t('accueil.table.glisser')}</span> · ${c.t('accueil.table.legende')}</p>
+    <div class="table-etiquette" data-etiquette aria-hidden="true" data-audit-ignorer hidden><span data-e="code"></span><span data-e="titre"></span><span data-e="sp"></span></div>
   </div>
   <script type="application/json" id="projets-json">${brut(donneesJson)}</script>
 </section>`;
@@ -180,7 +182,7 @@ ${table(c)}
 
 <section class="associes fond-carton" id="associes">
   <div class="conteneur associes-grille">
-    ${photo(c, 'associes', { classe: 'associes-media', ratio: '3 / 2', sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-anime="rideau"' })}
+    ${photo(c, 'associes-duo', { classe: 'associes-media', ratio: '3 / 2', sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-anime="rideau"' })}
     <div class="associes-texte">
       <h2 data-anime="lignes">${c.t('accueil.associes.titre')}</h2>
       <p class="noms"><span class="nom-a" data-effet="point-median">Alyssa Antonuccio</span><span class="point" aria-hidden="true"></span><span class="nom-f">Fabian Wieland</span></p>
@@ -197,13 +199,14 @@ ${table(c)}
 <section class="appel fond-orange" id="appel">
   <div class="conteneur appel-grille">
     <div>
-      <h2 data-anime="lignes">${c.t('accueil.appel.titre')}</h2>
+      <h2 data-anime>${c.t('accueil.appel.titre')}</h2>
       <p data-anime>${c.t('accueil.appel.texte')}</p>
       <p class="appel-actions" data-anime>${c.lien('contact', { ancre: 'ecrire', classe: 'bouton bouton--sombre', texte: c.t('accueil.appel.action') })}<a class="appel-tel" href="tel:+41799134336">A. Antonuccio · +41 79 913 43 36</a><a class="appel-tel" href="tel:+41795781845">F. Wieland · +41 79 578 18 45</a></p>
     </div>
     <figure class="riviera" data-visuel>
       <svg viewBox="0 0 400 240" data-fx="trace" role="img" aria-label="${c.s('accueil.appel.schema')}">
-        <path class="riviera-lac" d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240 L 0 240 Z"/>
+        <defs><pattern id="hachure-lac" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 H8" class="riviera-hachure"/></pattern><clipPath id="clip-lac"><path d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240 L 0 240 Z"/></clipPath></defs>
+        <rect class="riviera-lac" x="0" y="100" width="400" height="140" fill="url(#hachure-lac)" clip-path="url(#clip-lac)"/>
         <path class="riviera-rive" data-fx-trait d="M0 118 C 70 124 120 130 160 136 C 210 144 250 152 285 168 C 315 182 345 204 372 240"/>
         <text class="riviera-lac-nom" x="96" y="196">Léman</text>
         <g class="riviera-onde"><circle cx="130" cy="124" r="10"/><circle cx="130" cy="124" r="10"/></g>

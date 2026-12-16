@@ -1,4 +1,4 @@
-# Antonuccio Wieland Architectes · maquette v1
+# Antonuccio Wieland Architectes · maquette v2
 
 Maquette de démonstration du futur site du bureau, à partir de www.aw-ar.ch (relevé du 16 décembre 2026).
 Adresse prévue : https://antonuccio-wieland-maquette.vercel.app
@@ -33,7 +33,8 @@ Adresse prévue : https://antonuccio-wieland-maquette.vercel.app
 - News : les 25 actualités datées (reprises en partie sur l'accueil et la page Le bureau).
 
 ## Crédits des images
-- Toutes les photos, rendus et dessins viennent du site actuel du bureau. Aucune image générée par IA n'est utilisée.
+- Les photos, rendus et dessins viennent du site actuel du bureau.
+- Une image générée par IA : la planche des matériaux de la page Le bureau, marquée « Illustration générée ». Garder cette mention sur le site final, ou remplacer l'image par une vraie photo d'échantillons.
 
 ## À retirer à la mise en ligne définitive
 - `noindex` (balise robots dans `source/gabarits/commun.mjs`, en-tête X-Robots-Tag dans `vercel.json`).

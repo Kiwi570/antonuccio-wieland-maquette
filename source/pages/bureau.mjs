@@ -13,7 +13,7 @@ export default (c) => html`
     <p class="masque-ecran-bas">${c.t('bureau.texte')}</p>
     <p class="b-actions">${c.lien('contact', { ancre: 'ecrire', classe: 'bouton', texte: c.t('bureau.action'), attrs: 'data-action-principale' })}<span data-info-cle class="b-info">${c.t('bureau.info')}</span></p>
   </div>
-  ${photo(c, 'associes', { priorite: true, classe: 'b-ouv-media', sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-iris-centre data-effet="volet-portrait"' })}
+  ${photo(c, 'associes-duo', { priorite: true, classe: 'b-ouv-media', sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-iris-centre data-effet="volet-portrait"' })}
 </section>
 
 <section class="b-associes conteneur" id="associes">
@@ -29,6 +29,7 @@ export default (c) => html`
     ${photo(c, 'associes-travail', { classe: 'b-equipe-media', ratio: '16 / 10', sizes: '(max-width: 760px) 100vw, 45vw', attrs: 'data-fx="parallaxe"' })}
     <div>
       <h3 data-anime>${c.t('bureau.equipeTitre')}</h3>
+      <p data-anime>${c.t('bureau.equipeTexte')}</p>
       <ul class="b-liste" data-anime="cascade"><li>${c.t('bureau.elena')}</li><li>${c.t('bureau.amandine')}</li></ul>
     </div>
   </div>
@@ -51,7 +52,10 @@ export default (c) => html`
 </section>
 
 <section class="b-matieres conteneur" id="matieres">
-  ${photo(c, 'buga-comptoir', { classe: 'b-matieres-media', ratio: '4 / 5', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-anime="rideau"' })}
+  <div class="b-matieres-duo">
+    ${photo(c, 'buga-comptoir', { classe: 'b-matieres-media', ratio: '4 / 5', sizes: '(max-width: 760px) 60vw, 26vw', attrs: 'data-anime="rideau"' })}
+    ${photo(c, 'grok/materiaux', { classe: 'b-matieres-echantillons', ratio: '3 / 2', sizes: '(max-width: 760px) 60vw, 22vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
+  </div>
   <div>
     <h2 data-anime="lignes">${c.t('bureau.matieresTitre')}</h2>
     <p data-anime>${c.t('bureau.matieresTexte')}</p>
@@ -64,7 +68,9 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.t('bureau.histoireTitre')}</h2>
       <figure class="demenagement" data-visuel>
         <svg viewBox="0 0 360 200" role="img" aria-label="${c.s('bureau.planAlt')}">
-          <path class="dm-lac" d="M0 150 C 90 160 200 168 360 156 L 360 200 L 0 200 Z"/>
+          <defs><pattern id="hachure-dm" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 H8" class="dm-hachure"/></pattern><clipPath id="clip-dm"><path d="M0 150 C 90 160 200 168 360 156 L 360 200 L 0 200 Z"/></clipPath></defs>
+          <rect class="dm-lac" x="0" y="140" width="360" height="60" fill="url(#hachure-dm)" clip-path="url(#clip-dm)"/>
+          <path class="dm-rive" d="M0 150 C 90 160 200 168 360 156"/>
           <path class="dm-chemin" d="M96 70 C 120 120 190 126 238 132" />
           <circle class="dm-lieu" cx="96" cy="70" r="6"/><circle class="dm-lieu" cx="238" cy="132" r="6"/>
           <circle class="dm-point" r="9" cx="96" cy="70" data-effet="demenagement"/>

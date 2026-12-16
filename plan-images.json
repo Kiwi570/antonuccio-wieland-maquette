@@ -332,5 +332,23 @@
   "role": "galerie",
   "alt": "Visualisation : intérieur aux arcades rose pâle",
   "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl.jpg",
+  "nom": "associes-duo",
+  "role": "carte-service",
+  "alt": "Alyssa Antonuccio et Fabian Wieland",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/materiaux.jpg",
+  "nom": "grok/materiaux",
+  "role": "carte-service",
+  "alt": "Échantillons de mélèze, de chêne, de bois brûlé, de tavillons et d'enduit à la chaux",
+  "beaute": 4,
+  "page": "bureau",
+  "emplacement": "Page Le bureau : bande « Des matières qui reviennent »",
+  "priorite": "Conseillée",
+  "consigne_scene": "A neat row of building material samples on a light oak table: a planed larch board, a solid oak block, a charred black wood plank with a deep crackled texture, a small stack of split wooden shingles, a smooth lime plaster tile, raking side light revealing every grain, minimal composition"
  }
 ]

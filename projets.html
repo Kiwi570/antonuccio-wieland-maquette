@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,15 +34,15 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Epilogue';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Epilogue secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F2F1ED">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -161,11 +161,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <button type="button" class="filtre" data-pf="concours" aria-pressed="false">Concours et mandats <span>7</span></button>
       <button type="button" class="filtre" data-pf="en-cours" aria-pressed="false">En cours <span>2</span></button>
     </div>
+    <div class="p-tri" role="group" aria-label="Trier les projets">
+      <button type="button" class="filtre" data-tri="annee" aria-pressed="true">Plus récents</button>
+      <button type="button" class="filtre" data-tri="sp" aria-pressed="false">Plus grands</button>
+    </div>
     <p class="p-total" data-effet="surface-cumulee" style="--part:1"><span class="p-total-n" data-total>35 578</span> <span>m² de surface de plancher pour la sélection</span><span class="p-total-barre" aria-hidden="true"><span></span></span></p>
   </div>
   <p class="p-entete-liste" aria-hidden="true"><span>Code</span><span>Projet</span><span>Commune</span><span>Années</span><span>Surface</span></p>
   <div class="p-liste">
-    <details class="p-fiche" id="p-reso" data-type="realisation" data-statut="en-cours" data-sp="245">
+    <div class="p-apercu" data-apercu-fenetre aria-hidden="true" data-audit-ignorer hidden></div>
+    <details class="p-fiche" id="p-reso" data-type="realisation" data-statut="en-cours" data-sp="245" data-annee="2026" data-ordre="221_RESO">
       <summary class="p-ligne">
         <span class="p-code">221_RESO</span>
         <span class="p-titre">Transformation d&#39;un rural en deux logements <em class="p-encours">En cours</em></span>
@@ -185,10 +190,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,68.0 85.6,77.0 70.0,86.0 54.4,77.0"/><polygon class="c-g" points="54.4,77.0 70.0,86.0 70.0,104.0 54.4,95.0"/><polygon class="c-d" points="70.0,86.0 85.6,77.0 85.6,95.0 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 245 m² · 15,7 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,116.5 58.2,122.4 48.0,128.3 37.8,122.4"/><polygon class="c-g" points="37.8,122.4 48.0,128.3 48.0,140.0 37.8,134.1"/><polygon class="c-d" points="48.0,128.3 58.2,122.4 58.2,134.1 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 245 m² · 15,7 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-java" data-type="realisation" data-statut="en-cours" data-sp="80">
+    </details><details class="p-fiche" id="p-java" data-type="realisation" data-statut="en-cours" data-sp="80" data-annee="2026" data-ordre="214_JAVA">
       <summary class="p-ligne">
         <span class="p-code">214_JAVA</span>
         <span class="p-titre">Réaffectation d&#39;une étable d&#39;alpage <em class="p-encours">En cours</em></span>
@@ -207,10 +212,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,83.4 78.9,88.6 70.0,93.7 61.1,88.6"/><polygon class="c-g" points="61.1,88.6 70.0,93.7 70.0,104.0 61.1,98.9"/><polygon class="c-d" points="70.0,93.7 78.9,88.6 78.9,98.9 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 80 m² · 8,9 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,126.6 53.8,129.9 48.0,133.3 42.2,129.9"/><polygon class="c-g" points="42.2,129.9 48.0,133.3 48.0,140.0 42.2,136.6"/><polygon class="c-d" points="48.0,133.3 53.8,129.9 53.8,136.6 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 80 m² · 8,9 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-bame" data-type="concours" data-statut="termine" data-sp="3700">
+    </details><details class="p-fiche" id="p-bame" data-type="concours" data-statut="termine" data-sp="3700" data-annee="2025" data-ordre="228_BAME">
       <summary class="p-ligne">
         <span class="p-code">228_BAME</span>
         <span class="p-titre">Mandat d&#39;études parallèles pour le site scolaire de Bahyse</span>
@@ -229,10 +234,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-35.9 130.6,-0.9 70.0,34.0 9.4,-0.9"/><polygon class="c-g" points="9.4,-0.9 70.0,34.0 70.0,104.0 9.4,69.0"/><polygon class="c-d" points="70.0,34.0 130.6,-0.9 130.6,69.0 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 700 m² · 60,8 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,48.8 87.5,71.6 48.0,94.4 8.5,71.6"/><polygon class="c-g" points="8.5,71.6 48.0,94.4 48.0,140.0 8.5,117.2"/><polygon class="c-d" points="48.0,94.4 87.5,71.6 87.5,117.2 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 700 m² · 60,8 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-tope" data-type="realisation" data-statut="termine" data-sp="4300">
+    </details><details class="p-fiche" id="p-tope" data-type="realisation" data-statut="termine" data-sp="4300" data-annee="2025" data-ordre="223_TOPE" data-apercu="/assets/images/tope-tour-480.webp">
       <summary class="p-ligne">
         <span class="p-code">223_TOPE</span>
         <span class="p-titre">Rénovation et assainissement d&#39;une tour d&#39;habitation</span>
@@ -267,7 +272,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-labe" data-type="realisation" data-statut="termine" data-sp="255">
+    </details><details class="p-fiche" id="p-labe" data-type="realisation" data-statut="termine" data-sp="255" data-annee="2025" data-ordre="222_LABE" data-apercu="/assets/images/labe-maison-480.webp">
       <summary class="p-ligne">
         <span class="p-code">222_LABE</span>
         <span class="p-titre">Rénovation lourde et transformation d&#39;un grenier en logement</span>
@@ -298,7 +303,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-wepe" data-type="realisation" data-statut="termine" data-sp="75">
+    </details><details class="p-fiche" id="p-wepe" data-type="realisation" data-statut="termine" data-sp="75" data-annee="2025" data-ordre="217_WEPE" data-apercu="/assets/images/wepe-foret-640.webp">
       <summary class="p-ligne">
         <span class="p-code">217_WEPE</span>
         <span class="p-titre">Extension double d&#39;une maison</span>
@@ -329,7 +334,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-buga" data-type="realisation" data-statut="termine" data-sp="255">
+    </details><details class="p-fiche" id="p-buga" data-type="realisation" data-statut="termine" data-sp="255" data-annee="2025" data-ordre="211_BUGA" data-apercu="/assets/images/buga-epicerie-480.webp">
       <summary class="p-ligne">
         <span class="p-code">211_BUGA</span>
         <span class="p-titre">Transformation du Buffet de la Gare</span>
@@ -364,7 +369,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-babl" data-type="concours" data-statut="termine" data-sp="6754">
+    </details><details class="p-fiche" id="p-babl" data-type="concours" data-statut="termine" data-sp="6754" data-annee="2024" data-ordre="219_BABL" data-apercu="/assets/images/babl-rendu-480.webp">
       <summary class="p-ligne">
         <span class="p-code">219_BABL</span>
         <span class="p-titre">Agrandissement et assainissement du collège de Bahyse II + III <em class="p-prix">1er prix</em></span>
@@ -395,7 +400,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-cama" data-type="concours" data-statut="termine" data-sp="7845">
+    </details><details class="p-fiche" id="p-cama" data-type="concours" data-statut="termine" data-sp="7845" data-annee="2023" data-ordre="218_CAMA">
       <summary class="p-ligne">
         <span class="p-code">218_CAMA</span>
         <span class="p-titre">Concours : caserne de pompiers et parking P+R</span>
@@ -415,10 +420,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-99.7 158.2,-48.8 70.0,2.1 -18.2,-48.8"/><polygon class="c-g" points="-18.2,-48.8 70.0,2.1 70.0,104.0 -18.2,53.1"/><polygon class="c-d" points="70.0,2.1 158.2,-48.8 158.2,53.1 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 7 845 m² · 88,6 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-moi"><polygon class="c-h" points="100.0,7.1 157.5,40.4 100.0,73.6 42.5,40.4"/><polygon class="c-g" points="42.5,40.4 100.0,73.6 100.0,140.0 42.5,106.8"/><polygon class="c-d" points="100.0,73.6 157.5,40.4 157.5,106.8 100.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 7 845 m² · 88,6 m de côté</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-coli" data-type="concours" data-statut="termine" data-sp="1900">
+    </details><details class="p-fiche" id="p-coli" data-type="concours" data-statut="termine" data-sp="1900" data-annee="2023" data-ordre="216_COLI" data-apercu="/assets/images/coli-rendu-480.webp">
       <summary class="p-ligne">
         <span class="p-code">216_COLI</span>
         <span class="p-titre">Concours : bâtiment pour services publics <em class="p-prix">3e prix</em></span>
@@ -445,7 +450,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-sasi" data-type="concours" data-statut="termine" data-sp="1335">
+    </details><details class="p-fiche" id="p-sasi" data-type="concours" data-statut="termine" data-sp="1335" data-annee="2023" data-ordre="215_SASI" data-apercu="/assets/images/sasi-rendu-480.webp">
       <summary class="p-ligne">
         <span class="p-code">215_SASI</span>
         <span class="p-titre">Concours : nouveau foyer St-Raphaël <em class="p-prix">2e tour</em></span>
@@ -472,7 +477,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-mave" data-type="realisation" data-statut="termine" data-sp="182">
+    </details><details class="p-fiche" id="p-mave" data-type="realisation" data-statut="termine" data-sp="182" data-annee="2022" data-ordre="213_MAVE">
       <summary class="p-ligne">
         <span class="p-code">213_MAVE</span>
         <span class="p-titre">Construction d&#39;une maison en face des Dents de Morcles</span>
@@ -492,10 +497,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,73.0 83.4,80.7 70.0,88.5 56.6,80.7"/><polygon class="c-g" points="56.6,80.7 70.0,88.5 70.0,104.0 56.6,96.2"/><polygon class="c-d" points="70.0,88.5 83.4,80.7 83.4,96.2 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 182 m² · 13,5 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,119.8 56.8,124.8 48.0,129.9 39.2,124.8"/><polygon class="c-g" points="39.2,124.8 48.0,129.9 48.0,140.0 39.2,134.9"/><polygon class="c-d" points="48.0,129.9 56.8,124.8 56.8,134.9 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 182 m² · 13,5 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-fast" data-type="realisation" data-statut="termine" data-sp="45">
+    </details><details class="p-fiche" id="p-fast" data-type="realisation" data-statut="termine" data-sp="45" data-annee="2022" data-ordre="212_FAST" data-apercu="/assets/images/fast-chambre-480.webp">
       <summary class="p-ligne">
         <span class="p-code">212_FAST</span>
         <span class="p-titre">Réaménagement d&#39;une suite parentale</span>
@@ -525,7 +530,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-bepu" data-type="realisation" data-statut="termine" data-sp="118">
+    </details><details class="p-fiche" id="p-bepu" data-type="realisation" data-statut="termine" data-sp="118" data-annee="2022" data-ordre="208_BEPU" data-apercu="/assets/images/bepu-sejour-480.webp">
       <summary class="p-ligne">
         <span class="p-code">208_BEPU</span>
         <span class="p-titre">Transformation d&#39;un appartement dans les vignes</span>
@@ -551,7 +556,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-utt" data-type="realisation" data-statut="termine" data-sp="2690">
+    </details><details class="p-fiche" id="p-utt" data-type="realisation" data-statut="termine" data-sp="2690" data-annee="2021" data-ordre="999_UTT" data-apercu="/assets/images/utt-tour-480.webp">
       <summary class="p-ligne">
         <span class="p-code">999_UTT</span>
         <span class="p-titre">Extension d&#39;un bâtiment industriel</span>
@@ -578,7 +583,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-poch" data-type="concours" data-statut="termine" data-sp="3350">
+    </details><details class="p-fiche" id="p-poch" data-type="concours" data-statut="termine" data-sp="3350" data-annee="2021" data-ordre="207_POCH">
       <summary class="p-ligne">
         <span class="p-code">207_POCH</span>
         <span class="p-titre">Concours : agrandissement de l&#39;EMS Foyer Pierre-Olivier</span>
@@ -598,10 +603,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-29.1 127.6,4.2 70.0,37.4 12.4,4.2"/><polygon class="c-g" points="12.4,4.2 70.0,37.4 70.0,104.0 12.4,70.7"/><polygon class="c-d" points="70.0,37.4 127.6,4.2 127.6,70.7 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 350 m² · 57,9 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,53.2 85.6,74.9 48.0,96.6 10.4,74.9"/><polygon class="c-g" points="10.4,74.9 48.0,96.6 48.0,140.0 10.4,118.3"/><polygon class="c-d" points="48.0,96.6 85.6,74.9 85.6,118.3 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 350 m² · 57,9 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-imba" data-type="realisation" data-statut="termine" data-sp="735">
+    </details><details class="p-fiche" id="p-imba" data-type="realisation" data-statut="termine" data-sp="735" data-annee="2021" data-ordre="206_IMBA">
       <summary class="p-ligne">
         <span class="p-code">206_IMBA</span>
         <span class="p-titre">Rénovation d&#39;un immeuble d&#39;habitation</span>
@@ -621,10 +626,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,41.6 97.0,57.2 70.0,72.8 43.0,57.2"/><polygon class="c-g" points="43.0,57.2 70.0,72.8 70.0,104.0 43.0,88.4"/><polygon class="c-d" points="70.0,72.8 97.0,57.2 97.0,88.4 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 735 m² · 27,1 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,99.3 65.6,109.5 48.0,119.7 30.4,109.5"/><polygon class="c-g" points="30.4,109.5 48.0,119.7 48.0,140.0 30.4,129.8"/><polygon class="c-d" points="48.0,119.7 65.6,109.5 65.6,129.8 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 735 m² · 27,1 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-ver" data-type="realisation" data-statut="termine" data-sp="394">
+    </details><details class="p-fiche" id="p-ver" data-type="realisation" data-statut="termine" data-sp="394" data-annee="2019" data-ordre="999_VER" data-apercu="/assets/images/ver-villa-480.webp">
       <summary class="p-ligne">
         <span class="p-code">999_VER</span>
         <span class="p-titre">Transformation et réaffectation de la villa Vermont</span>
@@ -651,7 +656,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-ajne" data-type="concours" data-statut="termine" data-sp="1200">
+    </details><details class="p-fiche" id="p-ajne" data-type="concours" data-statut="termine" data-sp="1200" data-annee="2019" data-ordre="203_AJNE" data-apercu="/assets/images/ajne-rendu-480.webp">
       <summary class="p-ligne">
         <span class="p-code">203_AJNE</span>
         <span class="p-titre">Concours : école des Sablons transformée en auberge de jeunesse</span>
@@ -677,7 +682,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         </div>
       </div>
-    </details><details class="p-fiche" id="p-chav" data-type="realisation" data-statut="termine" data-sp="120">
+    </details><details class="p-fiche" id="p-chav" data-type="realisation" data-statut="termine" data-sp="120" data-annee="2019" data-ordre="201_CHAV">
       <summary class="p-ligne">
         <span class="p-code">201_CHAV</span>
         <span class="p-titre">Transformation d&#39;un chalet familial</span>
@@ -696,7 +701,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           </dl>
         </div>
         <div class="p-corps-media p-corps-media--cube">
-          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,78.8 80.9,85.1 70.0,91.4 59.1,85.1"/><polygon class="c-g" points="59.1,85.1 70.0,91.4 70.0,104.0 59.1,97.7"/><polygon class="c-d" points="70.0,91.4 80.9,85.1 80.9,97.7 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 120 m² · 11 m de côté</figcaption></figure>
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 200 150" aria-hidden="true"><g class="c-ref"><polygon points="122.0,7.1 179.5,40.4 122.0,73.6 64.5,40.4"/><polygon points="64.5,40.4 122.0,73.6 122.0,140.0 64.5,106.8"/><polygon points="122.0,73.6 179.5,40.4 179.5,106.8 122.0,140.0"/></g><g class="c-moi"><polygon class="c-h" points="48.0,123.6 55.1,127.7 48.0,131.8 40.9,127.7"/><polygon class="c-g" points="40.9,127.7 48.0,131.8 48.0,140.0 40.9,135.9"/><polygon class="c-d" points="48.0,131.8 55.1,127.7 55.1,135.9 48.0,140.0"/></g><path d="M6 144 H194" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 120 m² · 11 m de côté · en pointillé, la caserne de Marly (7 845 m²), le plus grand projet</figcaption></figure>
         </div>
       </div>
     </details>

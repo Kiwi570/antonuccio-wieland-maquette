@@ -32,3 +32,17 @@ export function dispositionTable(projets) {
   }
   return { volumes, largeur: L + 2 * M, profondeur: z - G + M };
 }
+
+/* Photos de chaque projet (vraies photos et images de concours du client) ; sans photo, une axonométrie de son volume. */
+export const PHOTOS = {
+  tope: ['tope-tour', 'tope-facade', 'tope-axo'], wepe: ['wepe-foret', 'wepe-hiver'], buga: ['buga-epicerie', 'buga-comptoir', 'buga-salle'],
+  babl: ['babl-rendu', 'babl-terrain'], coli: ['coli-rendu'], sasi: ['sasi-rendu'], ajne: ['ajne-rendu'], ver: ['ver-villa'],
+  utt: ['utt-tour'], fast: ['fast-chambre', 'fast-axo'], bepu: ['bepu-sejour'], labe: ['labe-maison', 'labe-grenier'],
+};
+/* Adresse d'une variante d'image d'au moins « min » pixels de large (la plus petite qui suffit). */
+export function variante(c, nom, min = 480) {
+  const i = (c.donnees.images || {})[nom]; if (!i) return null;
+  const ws = [...(i.largeurs || [])].sort((a, b) => a - b);
+  const w = ws.find((x) => x >= min) || ws[ws.length - 1];
+  return w ? { src: `/assets/images/${nom}-${w}.webp`, alt: i.alt || '', cadrage: i.cadrage || '50% 50%' } : null;
+}

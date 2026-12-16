@@ -1,26 +1,25 @@
 … fichiers
-  fait en 1 s
+  fait en 0 s
 … ouverture
-  fait en 32 s
+  fait en 31 s
 … mesures
-  15/234
-  42/234
-  73/234
-  96/234
-  125/234
-  155/234
-  177/234
-  205/234
-  234/234
-  fait en 273 s
+  17/234
+  44/234
+  77/234
+  98/234
+  127/234
+  158/234
+  182/234
+  207/234
+  fait en 269 s
 … mesures:balayage
-  fait en 47 s
+  fait en 46 s
 … films
-  fait en 131 s
+  fait en 133 s
 … bords
-  fait en 64 s
+  fait en 63 s
 … parcours:intro
-  fait en 58 s
+  fait en 57 s
 … parcours:menu
   fait en 4 s
 … parcours:liens
@@ -32,15 +31,15 @@
 … ecran
   fait en 13 s
 … fluidite
-  fait en 179 s
+  fait en 177 s
 … mouvement
   fait en 89 s
 … vitesse
-  fait en 15 s
+  fait en 16 s
 … captures
   fait en 132 s
 … safari
   fait en 0 s
 
-Échecs : 0 · À regarder : 14 · Non lancé : 1
-Rapport : /home/claude/antonuccio-wieland-maquette/_audit/rapport/rapport.md (passe 20261216-185237-complet)
+Échecs : 0 · À regarder : 15 · Non lancé : 1
+Rapport : /home/claude/travail-antonuccio/_audit/rapport/rapport.md (passe 20261216-202429-complet)
