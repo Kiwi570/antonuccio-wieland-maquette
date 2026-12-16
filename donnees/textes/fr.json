@@ -1,0 +1,352 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Parler de votre projet",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Le bureau",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaire simulé, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Architectes EPFL SIA · Vevey",
+    "legal": "Mentions légales : à compléter · Politique de confidentialité : à compléter",
+    "ide": "IDE CHE-176.143.744 TVA",
+    "fabian": "Fabian Wieland",
+    "alyssa": "Alyssa Antonuccio",
+    "voirProjet": "Voir la fiche du projet"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Antonuccio Wieland Architectes · bureau d'architecture à Vevey",
+      "description": "Antonuccio Wieland Architectes EPFL SIA, à Vevey : études, transformations, rénovations, constructions et concours d'architecture, visualisations. Vingt projets à la même échelle.",
+      "nav": "Accueil",
+      "partageAlt": "Le Buffet de la Gare des Avants transformé par Antonuccio Wieland Architectes, de nuit dans la neige",
+      "accroche": "Chaque projet à sa juste mesure"
+    },
+    "projets": {
+      "titre": "Projets · Antonuccio Wieland Architectes",
+      "description": "Les vingt projets du bureau : transformations, rénovations, constructions, concours et mandats d'études parallèles, avec communes, années, surfaces et maîtres d'ouvrage.",
+      "nav": "Projets",
+      "partageAlt": "La tour d'habitation de Villeneuve rénovée par le bureau",
+      "accroche": "Vingt projets depuis 2019"
+    },
+    "bureau": {
+      "titre": "Le bureau · Antonuccio Wieland Architectes",
+      "description": "Alyssa Antonuccio et Fabian Wieland, architectes EPFL, et leur équipe à Vevey : compétences, formations et histoire du bureau.",
+      "nav": "Le bureau",
+      "partageAlt": "Alyssa Antonuccio et Fabian Wieland, associés du bureau",
+      "accroche": "Deux associés, une équipe de quatre architectes"
+    },
+    "visualisations": {
+      "titre": "Visualisations d'architecture · Antonuccio Wieland Architectes",
+      "description": "Les images de projets que le bureau réalise pour d'autres architectes : concours, permis, présentations.",
+      "nav": "Visualisations",
+      "partageAlt": "Visualisation d'une façade en bois au crépuscule réalisée par le bureau",
+      "accroche": "Des images pour d'autres bureaux"
+    },
+    "contact": {
+      "titre": "Contact · Antonuccio Wieland Architectes, Vevey",
+      "description": "Écrire ou appeler Alyssa Antonuccio et Fabian Wieland, Place de l'Ancien-Port 2 à Vevey.",
+      "nav": "Contact",
+      "partageAlt": "La vitrine du bureau a·w·ar à Vevey",
+      "accroche": "Place de l'Ancien-Port 2, Vevey"
+    },
+    "404": {
+      "titre": "Page introuvable · Antonuccio Wieland Architectes",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "table": {
+      "surtitre": "Architectes EPFL SIA · Vevey",
+      "titre1": "Chaque projet",
+      "titre2": "à sa juste mesure.",
+      "texte": "Transformer un grenier de 1772, assainir une tour de 54 logements, gagner un concours d'école : vingt projets depuis 2019, posés ici à la même échelle.",
+      "action": "Parler de votre projet",
+      "info": "1er prix · collège de Bahyse, 2023",
+      "legende": "Chaque volume a pour base la surface de plancher du projet, à la même échelle.",
+      "region": "Table des vingt projets du bureau, à la même échelle",
+      "glisser": "Glissez pour tourner la table",
+      "gauche": "Tourner la table vers la gauche",
+      "droite": "Tourner la table vers la droite",
+      "filtres": "Filtrer les volumes",
+      "tous": "Tous",
+      "realisations": "Réalisations",
+      "concours": "Concours et mandats",
+      "encours": "En cours",
+      "echelle": "50 m",
+      "nord": "N",
+      "base": "Base : {sp} m², un carré de {cote} m de côté.",
+      "sp": "Surface",
+      "vb": "Volume bâti",
+      "mo": "Maître d'ouvrage",
+      "statutTermine": "Terminé",
+      "statutEnCours": "En cours",
+      "precedent": "Projet précédent sur la table",
+      "suivant": "Projet suivant sur la table"
+    },
+    "realisations": {
+      "titre": "Trois chantiers livrés, de 75 à 4 300 m².",
+      "texte": "Une tour habitée, une maison dans la pente, un buffet de gare : trois chantiers terminés entre décembre 2025 et janvier 2026.",
+      "tope": {
+        "lieu": "Villeneuve · 2023-2025",
+        "titre": "Une tour de 1968 rénovée habitée",
+        "texte": "11 étages, 54 logements : les loggias rejoignent les appartements, de nouveaux balcons s'ajoutent, environ 200 m² sont gagnés.",
+        "cote": "4 300 m²"
+      },
+      "wepe": {
+        "lieu": "Blonay - St-Légier · 2023-2025",
+        "titre": "Deux volumes sur pilotis",
+        "texte": "Un rez vitré et deux volumes légers : la pente et les racines des arbres restent intactes.",
+        "cote": "75 m²"
+      },
+      "buga": {
+        "lieu": "Les Avants · 2023-2025",
+        "titre": "Le Buffet de la Gare transformé",
+        "texte": "Épicerie, relais touristique et lieu d'exposition, autour d'un mobilier qui se déplace.",
+        "cote": "255 m²"
+      },
+      "tous": "Les vingt projets"
+    },
+    "metier": {
+      "titre": "De l'étude de faisabilité à la direction de chantier.",
+      "texte": "Le bureau suit un projet du premier croquis à la remise des clés, pour des particuliers, des fondations et des communes.",
+      "faisabilite": {
+        "titre": "Étude de faisabilité",
+        "texte": "Ce que permettent la parcelle, le bâtiment existant et le règlement, avant de dessiner."
+      },
+      "projet": {
+        "titre": "Projets et concours",
+        "texte": "Du croquis au dossier de mise à l'enquête, et des concours publics souvent menés avec d'autres bureaux."
+      },
+      "chantier": {
+        "titre": "Exécution et direction de chantier",
+        "texte": "Plans d'exécution, appels d'offres, suivi des entreprises jusqu'à la réception."
+      },
+      "images": {
+        "titre": "Visualisations",
+        "texte": "Des images de projet pour convaincre un jury, une commune ou un voisinage."
+      },
+      "formations": "Formations complémentaires CRB (organisation de projet, planification financière), CEB (estimation des bâtiments, monuments historiques) et SIA (marchés publics, restauration énergétique)."
+    },
+    "concours": {
+      "titre": "En 2023, un 1er prix, un 3e prix et un 2e tour.",
+      "texte": "Les concours publics sont une part du métier du bureau. Fabian Wieland est expert en marchés publics SIA et analyste à l'Observatoire des marchés publics romands (OMPr) depuis février 2023.",
+      "r1": {
+        "rang": "1er",
+        "suffixe": "prix",
+        "titre": "Collège de Bahyse, Blonay - St-Légier",
+        "texte": "Extension, surélévation et assainissement, avec Cristobal & Delgado Architectes.",
+        "date": "1er septembre 2023"
+      },
+      "r3": {
+        "rang": "3e",
+        "suffixe": "prix",
+        "titre": "Bâtiment pour services publics, Liddes",
+        "texte": "Un bâtiment en partie enterré, habillé de bois brûlé, avec Nomad Architectes.",
+        "date": "20 avril 2023"
+      },
+      "r2": {
+        "rang": "2e",
+        "suffixe": "tour",
+        "titre": "Foyer St-Raphaël, Sion",
+        "texte": "Un foyer pour jeunes autour d'un bloc rocheux, avec Nomad Architectes.",
+        "date": "4 avril 2023"
+      },
+      "lien": "Tous les concours"
+    },
+    "images": {
+      "titre": "Des images pour d'autres bureaux.",
+      "texte": "Le bureau réalise aussi les visualisations de projets dessinés par d'autres architectes : MOR& Architectes, Nazario Branca Architectes et des mandats privés, du Valais au canton de Fribourg.",
+      "lien": "Voir les visualisations",
+      "rendu": "Calcul de l'image",
+      "region": "Visualisations, rangée qui défile"
+    },
+    "chantiers": {
+      "titre": "En ce moment sur les chantiers.",
+      "grim": {
+        "code": "232_GRIM",
+        "titre": "Transformation d'un immeuble de cinq logements",
+        "lieu": "Montreux",
+        "debut": "2026-09-07",
+        "dateTexte": "ouvert le 7 septembre 2026"
+      },
+      "reso": {
+        "code": "221_RESO",
+        "titre": "Un rural transformé en deux logements",
+        "lieu": "Sonzier",
+        "debut": "2026-01-12",
+        "dateTexte": "ouvert le 12 janvier 2026"
+      },
+      "jours": "jours de chantier",
+      "livres": "Derniers chantiers terminés",
+      "l1": "Tour d'habitation, Villeneuve · 15 janvier 2026",
+      "l2": "Buffet de la Gare, Les Avants · 1er décembre 2025",
+      "l3": "Extension double, Blonay - St-Légier · 1er décembre 2025",
+      "alt": "La tour de Villeneuve sous échafaudage pendant le chantier"
+    },
+    "associes": {
+      "titre": "Deux associés, deux manières de tenir un projet.",
+      "alyssa": "Architecte EPFL et estimatrice ECA. Tenace et minutieuse, elle tient au dialogue avec les maîtres d'ouvrage.",
+      "fabian": "Architecte EPFL, SIA REG-A, expert en marchés publics SIA. Créatif et pragmatique.",
+      "equipe": "Avec Elena Brusseleers, architecte ULB, et Amandine Chessex, architecte ETHZ.",
+      "lien": "Le bureau"
+    },
+    "appel": {
+      "titre": "Un bâtiment à transformer, assainir ou construire ?",
+      "texte": "Écrivez ou appelez directement l'un des deux associés. Le bureau est Place de l'Ancien-Port 2, à Vevey.",
+      "action": "Parler de votre projet",
+      "schema": "Schéma de la Riviera : le bureau à Vevey et les communes de ses projets proches",
+      "schemaLegende": "Schéma, sans échelle"
+    }
+  },
+  "projets": {
+    "surtitre": "Index des projets",
+    "titre": "Vingt projets depuis 2019.",
+    "texte": "Transformations, rénovations, constructions, concours et mandats d'études : chaque fiche donne la commune, les années, le maître d'ouvrage et les surfaces.",
+    "action": "Parler de votre projet",
+    "info": "13 réalisations · 7 concours et mandats",
+    "filtres": "Filtrer les projets",
+    "total": "m² de surface de plancher pour la sélection",
+    "colCode": "Code",
+    "colProjet": "Projet",
+    "colCommune": "Commune",
+    "colAnnees": "Années",
+    "colSurface": "Surface",
+    "ouvrir": "Ouvrir la fiche",
+    "fermer": "Fermer la fiche",
+    "vide": "Photos du projet à fournir",
+    "plan": "Base à l'échelle : {sp} m²",
+    "galerie": "Les projets en images",
+    "fin": "Votre projet n'est pas dans la liste ?",
+    "finTexte": "Une transformation, un assainissement, un concours : écrivez au bureau.",
+    "finAction": "Écrire au bureau",
+    "dessinsTitre": "Le trait du bureau.",
+    "dessinsTexte": "Plans, coupes et façades au trait rouge sur fond gris : les dessins accompagnent chaque projet, du concours au chantier.",
+    "statut": "Statut",
+    "environ": "env.",
+    "cote": "{cote} m de côté"
+  },
+  "bureau": {
+    "surtitre": "Le bureau",
+    "titre": "Antonuccio Wieland, depuis 2022 à Vevey.",
+    "texte": "Alyssa Antonuccio et Fabian Wieland, architectes EPFL, ont créé le bureau le 1er janvier 2022. Ils travaillent aujourd'hui à quatre, Place de l'Ancien-Port 2.",
+    "action": "Parler de votre projet",
+    "info": "Architectes EPFL SIA · Sàrl",
+    "alyssa": {
+      "nom": "Alyssa Antonuccio",
+      "role": "Architecte EPFL, estimatrice ECA",
+      "texte": "Tenace et minutieuse, elle tient au dialogue avec les maîtres d'ouvrage.",
+      "tel": "+41 79 913 43 36",
+      "telLien": "+41799134336"
+    },
+    "fabian": {
+      "nom": "Fabian Wieland",
+      "role": "Architecte EPFL, SIA REG-A",
+      "texte": "Créatif et pragmatique. Expert en marchés publics SIA et analyste à l'Observatoire des marchés publics romands.",
+      "tel": "+41 79 578 18 45",
+      "telLien": "+41795781845"
+    },
+    "equipeTitre": "L'équipe",
+    "elena": "Elena Brusseleers, architecte ULB, depuis septembre 2024",
+    "amandine": "Amandine Chessex, architecte ETHZ, depuis février 2024",
+    "metierTitre": "Ce que le bureau fait",
+    "formationsTitre": "Formations complémentaires",
+    "crb": "CRB : organisation de projet et planification financière",
+    "ceb": "CEB : estimation des bâtiments et monuments historiques",
+    "sia": "SIA : marchés publics de service et restauration énergétique",
+    "matieresTitre": "Des matières qui reviennent",
+    "matieresTexte": "Mélèze à Vérossaz, chêne à Montreux et à Pully, bois brûlé à Liddes, tavillon conservé aux Avants : le bois revient d'un projet à l'autre.",
+    "histoireTitre": "Quatre ans, deux adresses",
+    "h1": {
+      "date": "1er janvier 2022",
+      "texte": "Création d'Antonuccio Wieland Architectes Sàrl."
+    },
+    "h2": {
+      "date": "20 juin 2022",
+      "texte": "Mise en ligne du site du bureau."
+    },
+    "h3": {
+      "date": "1er novembre 2023",
+      "texte": "Installation rue du Centre 14, à Vevey."
+    },
+    "h4": {
+      "date": "1er février 2024",
+      "texte": "Arrivée d'Amandine Chessex."
+    },
+    "h5": {
+      "date": "1er septembre 2024",
+      "texte": "Arrivée d'Elena Brusseleers."
+    },
+    "h6": {
+      "date": "1er janvier 2025",
+      "texte": "Nouveaux locaux, Place de l'Ancien-Port 2."
+    },
+    "rue": "Rue du Centre 14",
+    "port": "Place de l'Ancien-Port 2",
+    "planAlt": "Schéma de Vevey : le bureau passe de la rue du Centre à la Place de l'Ancien-Port",
+    "fin": "Rencontrer le bureau",
+    "finTexte": "Un premier échange permet de voir si l'étude de faisabilité est utile.",
+    "finAction": "Prendre contact"
+  },
+  "visualisations": {
+    "surtitre": "Visualisations",
+    "titre": "Des images pour les projets des autres.",
+    "texte": "Concours, mise à l'enquête, présentation à une commune : le bureau réalise les visualisations de projets dessinés par d'autres architectes.",
+    "action": "Demander une visualisation",
+    "info": "11 mandats, du Valais à Fribourg",
+    "pourTitre": "Pour qui",
+    "pourTexte": "Les images de cette page ont été réalisées pour ces projets :",
+    "galerieTitre": "Douze images",
+    "galerieTexte": "Touchez une image pour l'ouvrir en grand.",
+    "precedente": "Image précédente",
+    "suivante": "Image suivante",
+    "fermer": "Fermer",
+    "fin": "Une image pour votre concours ?",
+    "finTexte": "Envoyez les plans et l'échéance : le bureau vous répond.",
+    "finAction": "Demander une visualisation"
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre": "Parlons de votre bâtiment.",
+    "texte": "Écrivez au bureau ou appelez directement l'un des deux associés.",
+    "info": "Place de l'Ancien-Port 2, 1800 Vevey",
+    "adresseTitre": "Le bureau",
+    "telTitre": "Appeler",
+    "emailTitre": "Écrire",
+    "formTitre": "Décrire votre projet",
+    "formTexte": "Trois questions, puis votre message.",
+    "nom": "Nom et prénom",
+    "email": "E-mail",
+    "tel": "Téléphone (facultatif)",
+    "type": "Type de projet",
+    "typeTransformation": "Transformation ou rénovation",
+    "typeConstruction": "Construction neuve",
+    "typeAssainissement": "Assainissement énergétique",
+    "typeConcours": "Concours ou marché public",
+    "typeVisualisation": "Visualisation",
+    "typeAutre": "Autre",
+    "commune": "Commune du projet",
+    "message": "Votre message",
+    "donnees": "Vos données servent seulement à répondre à votre demande (nLPD). <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+    "envoyer": "Envoyer le message",
+    "schemaTitre": "Venir au bureau",
+    "schemaTexte": "Place de l'Ancien-Port 2, au bord du lac, au centre de Vevey.",
+    "alt": "La vitrine du bureau, logo a·w·ar"
+  },
+  "introuvable": {
+    "titre": "Cette pièce n'est pas au plan.",
+    "texte": "La page demandée n'existe pas ou a changé d'adresse.",
+    "retour": "Retour à l'accueil",
+    "projets": "Voir les projets"
+  }
+}

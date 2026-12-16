@@ -1,0 +1,73 @@
+{
+  "client": "antonuccio-wieland",
+  "activite": "bâtiment",
+  "direction": "La table de maquettes",
+  "date": "2026-12-16T15:38:54.001Z",
+  "images": [
+    {
+      "nom": "grok/maquettes-etude",
+      "fichier": "maquettes-etude.jpg",
+      "page": "bureau",
+      "emplacement": "Page Le bureau : bande « Étude de faisabilité », fond derrière le texte",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Several small white architectural study models made of foam board and basswood, simple abstract building volumes of different sizes (cubes, long bars, a small tower), standing on a pale grey worktable, a green cutting mat edge at the right border, long soft shadows from low raking afternoon light, three-quarter top view, empty calm area on the left third of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm, precise, architectural studio mood, palette of pale paper grey, warm white, light basswood, graphite, a touch of vermilion, soft raking afternoon daylight from a large window, tactile white foam board, basswood, tracing paper, larch and oak, set in a bright architecture studio worktable on a clear winter afternoon, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/calque-esquisse",
+      "fichier": "calque-esquisse.jpg",
+      "page": "bureau",
+      "emplacement": "Page Le bureau : carte « Projet et concours »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of a sheet of translucent yellow tracing paper laid over a white sheet, loose graphite pencil sketch of abstract plan lines and a few hatched walls, lines only with no lettering and no numbers, a triangular architect scale ruler and a mechanical pencil resting diagonally, soft daylight, paper grain visible. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, precise, architectural studio mood, palette of pale paper grey, warm white, light basswood, graphite, a touch of vermilion, soft raking afternoon daylight from a large window, tactile white foam board, basswood, tracing paper, larch and oak, set in a bright architecture studio worktable on a clear winter afternoon, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/materiaux",
+      "fichier": "materiaux.jpg",
+      "page": "bureau",
+      "emplacement": "Page Le bureau : carte « Matières »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A neat row of building material samples on a light oak table: a planed larch board, a solid oak block, a charred black wood plank with a deep crackled texture, a small stack of split wooden shingles, a smooth lime plaster tile, raking side light revealing every grain, minimal composition. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, precise, architectural studio mood, palette of pale paper grey, warm white, light basswood, graphite, a touch of vermilion, soft raking afternoon daylight from a large window, tactile white foam board, basswood, tracing paper, larch and oak, set in a bright architecture studio worktable on a clear winter afternoon, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/chantier-plans",
+      "fichier": "chantier-plans.jpg",
+      "page": "bureau",
+      "emplacement": "Page Le bureau : carte « Exécution et direction de chantier »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Two rolled construction drawings tied with a rubber band and a clean white safety helmet resting on a raw plywood site table, a folding ruler beside them, softly blurred bare concrete wall in the background, crisp morning light, nobody. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, precise, architectural studio mood, palette of pale paper grey, warm white, light basswood, graphite, a touch of vermilion, soft raking afternoon daylight from a large window, tactile white foam board, basswood, tracing paper, larch and oak, set in a bright architecture studio worktable on a clear winter afternoon, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/piece-manquante",
+      "fichier": "piece-manquante.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable : image en tête de page",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single small white foam-board study model of a simple gabled house on a pale grey table, one wall panel missing and lying flat beside the model, a scalpel and a pot of glue nearby, soft raking light, playful but clean, empty calm space on the left. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm, precise, architectural studio mood, palette of pale paper grey, warm white, light basswood, graphite, a touch of vermilion, soft raking afternoon daylight from a large window, tactile white foam board, basswood, tracing paper, larch and oak, set in a bright architecture studio worktable on a clear winter afternoon, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Antonuccio Wieland Architectes EPFL SIA Sàrl",
+  "url": "https://antonuccio-wieland-maquette.vercel.app/",
+  "email": "info@aw-ar.ch",
+  "telephone": "+41799134336",
+  "address": { "@type": "PostalAddress", "streetAddress": "Place de l'Ancien-Port 2", "postalCode": "1800", "addressLocality": "Vevey", "addressCountry": "CH" },
+  "founder": [ { "@type": "Person", "name": "Alyssa Antonuccio" }, { "@type": "Person", "name": "Fabian Wieland" } ],
+  "foundingDate": "2022-01-01",
+  "taxID": "CHE-176.143.744",
+  "sameAs": [ "https://www.instagram.com/antonucciowieland" ],
+  "description": "Bureau d'architecture à Vevey : étude, développement et réalisation de projets et de concours d'architecture, visualisations."
+}

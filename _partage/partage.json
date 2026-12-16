@@ -1,0 +1,194 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "buga-facade-1280.webp",
+      "poids": 76302,
+      "sujet": {
+        "x": 600,
+        "y": 17,
+        "l": 600,
+        "h": 512
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "bureau",
+      "langue": "fr",
+      "fichier": "assets/partage/bureau-fr.jpg",
+      "gabarit": "droite",
+      "image": "associes-784.webp",
+      "poids": 59163,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 495
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "bureau-vitrine-784.webp",
+      "poids": 84992,
+      "sujet": {
+        "x": 718,
+        "y": 151,
+        "l": 364,
+        "h": 358
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "projets",
+      "langue": "fr",
+      "fichier": "assets/partage/projets-fr.jpg",
+      "gabarit": "droite",
+      "image": "tope-paysage-1280.webp",
+      "poids": 102988,
+      "sujet": {
+        "x": 677,
+        "y": 48,
+        "l": 447,
+        "h": 582
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 69,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "visualisations",
+      "langue": "fr",
+      "fichier": "assets/partage/visualisations-fr.jpg",
+      "gabarit": "droite",
+      "image": "viz-03-1280.webp",
+      "poids": 88739,
+      "sujet": {
+        "x": 600,
+        "y": 54,
+        "l": 600,
+        "h": 494
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

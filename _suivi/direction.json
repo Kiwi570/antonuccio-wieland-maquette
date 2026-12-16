@@ -1,0 +1,13 @@
+{
+  "nom": "La table de maquettes",
+  "client": "antonuccio-wieland",
+  "ambiance": "calm, precise, architectural studio",
+  "palette": "pale paper grey, warm white, light basswood, graphite, a touch of vermilion",
+  "lumiere": "soft raking afternoon daylight from a large window",
+  "matieres": "white foam board, basswood, tracing paper, larch and oak",
+  "saison": "a clear winter afternoon",
+  "lieu": "a bright architecture studio worktable",
+  "sujet": "white architectural study models",
+  "lieux_reels": ["Vevey", "Montreux", "Blonay", "St-Légier", "Villeneuve", "Veytaux", "Les Avants", "Sonzier", "Vérossaz", "Marly", "Liddes", "Sion", "Villars-sur-Chamby", "Pully", "Chamoson", "Clarens", "Yverdon", "Neuchâtel", "Genève", "Dents de Morcles", "Léman", "Grimisuat", "Bulle", "Agettes", "Neirivue", "Valeyres", "Saillon", "Conthey"],
+  "lieu_du_client": []
+}

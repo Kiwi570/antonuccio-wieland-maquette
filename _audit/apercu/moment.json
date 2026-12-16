@@ -1,0 +1,62 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 20,
+  "main": 35,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tourner la table vers la droit",
+    "223_TOPE, Rénovation et assain",
+    "Concours et mandats 7"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1.6,
+  "epingle": false,
+  "change": 69,
+  "seul": 19,
+  "main": 59,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tourner la table vers la droit",
+    "223_TOPE, Rénovation et assain",
+    "Concours et mandats 7"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 2,
+  "epingle": false,
+  "change": 70,
+  "seul": 23,
+  "main": 61,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tourner la table vers la droit",
+    "223_TOPE, Rénovation et assain",
+    "Concours et mandats 7"
+   ]
+  }
+ }
+]

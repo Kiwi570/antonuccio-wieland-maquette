@@ -1,0 +1,336 @@
+[
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-49.png",
+  "nom": "dessin-plan",
+  "role": "galerie",
+  "alt": "Plan d'implantation d'un bâtiment en équerre",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-43.png",
+  "nom": "dessin-facade",
+  "role": "galerie",
+  "alt": "Façade sud d'un bâtiment scolaire, trait rouge",
+  "beaute": 4
+ },
+ {
+  "source": "recu/projets-6.png",
+  "nom": "dessin-coupe",
+  "role": "galerie",
+  "alt": "Coupe d'une maison dans le terrain, arbres dessinés de part et d'autre",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-50.png",
+  "nom": "dessin-situation",
+  "role": "galerie",
+  "alt": "Plan de situation : un volume orange posé dans la pente, courbes de niveau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-61.jpg",
+  "nom": "buga-facade",
+  "role": "section-fond",
+  "alt": "Le Buffet de la Gare des Avants à la tombée de la nuit, fenêtres éclairées dans la neige",
+  "beaute": 5,
+  "mobile": true,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-63.jpg",
+  "nom": "buga-epicerie",
+  "role": "carte-service",
+  "alt": "L'épicerie du Buffet de la Gare, étagères en bois clair sous le plafond peint",
+  "beaute": 5
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-56.jpg",
+  "nom": "buga-comptoir",
+  "role": "portrait",
+  "alt": "Comptoir en bois perforé du Buffet de la Gare",
+  "beaute": 5
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-65.jpg",
+  "nom": "buga-salle",
+  "role": "carte-service",
+  "alt": "Salle boisée du Buffet de la Gare ouverte sur la neige",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-57.jpg",
+  "nom": "buga-expo",
+  "role": "portrait",
+  "alt": "Mobilier modulable et panneaux d'exposition dans la salle du Buffet",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-75.jpg",
+  "nom": "tope-tour",
+  "role": "portrait",
+  "alt": "La tour d'habitation de Villeneuve rénovée, balcons neufs et loggias",
+  "beaute": 5,
+  "mobile": true
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-76.jpg",
+  "nom": "tope-paysage",
+  "role": "section-fond",
+  "alt": "La tour de Villeneuve rénovée entre les vignes et les montagnes",
+  "beaute": 5,
+  "mobile": true,
+  "page": "projets"
+ },
+ {
+  "source": "recu/news-19.jpg",
+  "nom": "tope-facade",
+  "role": "carte-service",
+  "alt": "Façade rénovée de la tour de Villeneuve sous le ciel bleu",
+  "beaute": 4
+ },
+ {
+  "source": "recu/news-20.png",
+  "nom": "tope-axo",
+  "role": "vignette",
+  "alt": "Schéma de l'assainissement énergétique de la tour",
+  "beaute": 4
+ },
+ {
+  "source": "recu/news-7.jpg",
+  "nom": "tope-chantier",
+  "role": "carte-service",
+  "alt": "La tour de Villeneuve sous échafaudage pendant le chantier",
+  "beaute": 3
+ },
+ {
+  "source": "recu/projets-7.jpg",
+  "nom": "wepe-foret",
+  "role": "section-fond",
+  "alt": "L'extension sur pilotis en bois sombre, posée dans la pente sous les arbres",
+  "beaute": 5,
+  "mobile": true
+ },
+ {
+  "source": "recu/projets-8.jpg",
+  "nom": "wepe-volume",
+  "role": "portrait",
+  "alt": "Volume en bois sur pilotis entre les branches",
+  "beaute": 5
+ },
+ {
+  "source": "recu/news.jpg",
+  "nom": "wepe-hiver",
+  "role": "portrait",
+  "alt": "L'extension en bois dans la neige",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-21.jpg",
+  "nom": "babl-rendu",
+  "role": "carte-service",
+  "alt": "Image du projet lauréat pour le collège de Bahyse, façades et stores roses",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-22.jpg",
+  "nom": "babl-terrain",
+  "role": "carte-service",
+  "alt": "Le collège de Bahyse et son terrain de sport, image du concours",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-36.jpg",
+  "nom": "coli-rendu",
+  "role": "carte-service",
+  "alt": "Image du concours de Liddes, 3e prix : bâtiment en bois brûlé et camion de pompiers",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-71.jpg",
+  "nom": "sasi-rendu",
+  "role": "carte-service",
+  "alt": "Image du concours du foyer St-Raphaël, entrée contre le bloc rocheux",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-31.jpg",
+  "nom": "ajne-rendu",
+  "role": "carte-service",
+  "alt": "Image du concours de l'auberge de jeunesse, hall avec voyageurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-88.jpg",
+  "nom": "ver-villa",
+  "role": "carte-service",
+  "alt": "La villa Vermont à Genève, volets verts et grand saule",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-73.jpg",
+  "nom": "utt-tour",
+  "role": "carte-service",
+  "alt": "La tour en bois de l'extension industrielle, bardage gris",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-25.jpg",
+  "nom": "fast-chambre",
+  "role": "carte-service",
+  "alt": "La suite parentale : le mur en chêne réunit lit, niches et rangements",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-33.png",
+  "nom": "fast-axo",
+  "role": "vignette",
+  "alt": "Axonométrie de la suite parentale et de son mur en chêne",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-20.jpg",
+  "nom": "bepu-sejour",
+  "role": "carte-service",
+  "alt": "Séjour et meubles en chêne de l'appartement de Pully",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-67.jpg",
+  "nom": "labe-maison",
+  "role": "carte-service",
+  "alt": "La maison vigneronne de 1772 à Veytaux, pierre et volets verts",
+  "beaute": 4
+ },
+ {
+  "source": "recu/news-11.jpg",
+  "nom": "labe-grenier",
+  "role": "carte-service",
+  "alt": "Le grenier de la maison vigneronne avant les travaux",
+  "beaute": 3
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl.jpg",
+  "nom": "associes",
+  "role": "portrait",
+  "alt": "Alyssa Antonuccio et Fabian Wieland",
+  "beaute": 4,
+  "mobile": true,
+  "page": "bureau"
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-95.jpg",
+  "nom": "associes-travail",
+  "role": "carte-service",
+  "alt": "Les deux associés au travail dans le bureau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/news-16.jpg",
+  "nom": "bureau-vitrine",
+  "role": "portrait",
+  "alt": "La vitrine du bureau au logo a·w·ar",
+  "beaute": 4,
+  "mobile": true,
+  "page": "contact"
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-77.gif",
+  "nom": "maquette-reelle",
+  "role": "carte-service",
+  "alt": "Maquette d'étude d'une maison posée sur un socle orange",
+  "beaute": 4
+ },
+ {
+  "source": "recu/news-8.jpg",
+  "nom": "chantier-demolition",
+  "role": "carte-service",
+  "alt": "Démolition intérieure pendant un chantier de transformation",
+  "beaute": 3
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-2.jpg",
+  "nom": "viz-01",
+  "role": "galerie",
+  "alt": "Visualisation : pré alpin, maison en bois clair et moutons",
+  "beaute": 5
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-3.jpg",
+  "nom": "viz-02",
+  "role": "galerie",
+  "alt": "Visualisation : salle de restaurant sous un plafond en béton",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-4.jpg",
+  "nom": "viz-03",
+  "role": "ouverture",
+  "alt": "Visualisation : façade en bois au crépuscule",
+  "beaute": 5,
+  "mobile": true,
+  "page": "visualisations"
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-5.jpg",
+  "nom": "viz-04",
+  "role": "galerie",
+  "alt": "Visualisation : maison de village dans un pré",
+  "beaute": 5
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-6.jpg",
+  "nom": "viz-05",
+  "role": "galerie",
+  "alt": "Visualisation : séjour sous une charpente en bois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-8.jpg",
+  "nom": "viz-06",
+  "role": "galerie",
+  "alt": "Visualisation : hall lumineux d’un campus",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-9.jpg",
+  "nom": "viz-07",
+  "role": "galerie",
+  "alt": "Visualisation : maison familiale au milieu des vignes",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-11.jpg",
+  "nom": "viz-08",
+  "role": "galerie",
+  "alt": "Visualisation : grand volume sous charpente avec escalier",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-13.jpg",
+  "nom": "viz-09",
+  "role": "galerie",
+  "alt": "Visualisation : école claire et son préau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-14.jpg",
+  "nom": "viz-10",
+  "role": "galerie",
+  "alt": "Visualisation : salle de crèche en bois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-15.jpg",
+  "nom": "viz-11",
+  "role": "galerie",
+  "alt": "Visualisation : village, église et prairie",
+  "beaute": 4
+ },
+ {
+  "source": "recu/antonuccio-wieland-architectes-epfl-16.jpg",
+  "nom": "viz-12",
+  "role": "galerie",
+  "alt": "Visualisation : intérieur aux arcades rose pâle",
+  "beaute": 4
+ }
+]

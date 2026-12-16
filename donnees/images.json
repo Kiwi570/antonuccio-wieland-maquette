@@ -1,0 +1,3347 @@
+{
+ "dessin-plan": {
+  "nom": "dessin-plan",
+  "source": "recu/antonuccio-wieland-architectes-epfl-49.png",
+  "role": "galerie",
+  "alt": "Plan d'implantation d'un bâtiment en équerre",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "a91f0503a47330b6",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "44% 42%",
+  "sujet": {
+   "x": 7.2,
+   "y": 12.4,
+   "l": 65.9,
+   "h": 52.2
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.95,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.81,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.68,
+    "ton": "clair"
+   },
+   {
+    "cote": "haut",
+    "score": 0.68,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 0,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "dessin-plan-480.webp",
+   "dessin-plan-640.webp",
+   "dessin-plan-960.webp"
+  ],
+  "poids": {
+   "dessin-plan-480.webp": 35760,
+   "dessin-plan-640.webp": 51692,
+   "dessin-plan-960.webp": 90340
+  },
+  "media": "c.media({ nom: 'dessin-plan', alt: \"Plan d'implantation d'un bâtiment en équerre\", cadrage: '44% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "dessin-facade": {
+  "nom": "dessin-facade",
+  "source": "recu/antonuccio-wieland-architectes-epfl-43.png",
+  "role": "galerie",
+  "alt": "Façade sud d'un bâtiment scolaire, trait rouge",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "8755e08e2fa6ef31",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "51% 50%",
+  "sujet": {
+   "x": 21.1,
+   "y": 40.8,
+   "l": 61.7,
+   "h": 21.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 1,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.95,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.84,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.79,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 26,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "dessin-facade-480.webp",
+   "dessin-facade-640.webp",
+   "dessin-facade-960.webp"
+  ],
+  "poids": {
+   "dessin-facade-480.webp": 17862,
+   "dessin-facade-640.webp": 26786,
+   "dessin-facade-960.webp": 50468
+  },
+  "media": "c.media({ nom: 'dessin-facade', alt: \"Façade sud d'un bâtiment scolaire, trait rouge\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "dessin-coupe": {
+  "nom": "dessin-coupe",
+  "source": "recu/projets-6.png",
+  "role": "galerie",
+  "alt": "Coupe d'une maison dans le terrain, arbres dessinés de part et d'autre",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "c0de78da9e5aacfd",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "42% 50%",
+  "sujet": {
+   "x": 29.4,
+   "y": 38.6,
+   "l": 25,
+   "h": 21.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.97,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.95,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.84,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.84,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 26,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "dessin-coupe-480.webp",
+   "dessin-coupe-640.webp",
+   "dessin-coupe-960.webp"
+  ],
+  "poids": {
+   "dessin-coupe-480.webp": 26558,
+   "dessin-coupe-640.webp": 41360,
+   "dessin-coupe-960.webp": 79872
+  },
+  "media": "c.media({ nom: 'dessin-coupe', alt: \"Coupe d'une maison dans le terrain, arbres dessinés de part et d'autre\", cadrage: '42% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "dessin-situation": {
+  "nom": "dessin-situation",
+  "source": "recu/antonuccio-wieland-architectes-epfl-50.png",
+  "role": "galerie",
+  "alt": "Plan de situation : un volume orange posé dans la pente, courbes de niveau",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "4f3673db5ec49a68",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "53% 50%",
+  "sujet": {
+   "x": 30.9,
+   "y": 24.5,
+   "l": 52.1,
+   "h": 54.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.92,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.89,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.88,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.82,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 26,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "dessin-situation-480.webp",
+   "dessin-situation-640.webp",
+   "dessin-situation-960.webp"
+  ],
+  "poids": {
+   "dessin-situation-480.webp": 31000,
+   "dessin-situation-640.webp": 45228,
+   "dessin-situation-960.webp": 79734
+  },
+  "media": "c.media({ nom: 'dessin-situation', alt: \"Plan de situation : un volume orange posé dans la pente, courbes de niveau\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "buga-facade": {
+  "nom": "buga-facade",
+  "source": "recu/antonuccio-wieland-architectes-epfl-61.jpg",
+  "role": "section-fond",
+  "alt": "Le Buffet de la Gare des Avants à la tombée de la nuit, fenêtres éclairées dans la neige",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "276c5bd5c31b6009",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 52%"
+  },
+  "cadrage": "51% 50%",
+  "sujet": {
+   "x": 6.5,
+   "y": 2.7,
+   "l": 89.7,
+   "h": 81.3
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.45,
+    "ton": "sombre"
+   },
+   {
+    "cote": "bas",
+    "score": 0.29,
+    "ton": "sombre"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.25,
+    "ton": "sombre"
+   },
+   {
+    "cote": "droite",
+    "score": 0.18,
+    "ton": "sombre"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 241,
+   "width": 2000,
+   "height": 1125,
+   "source": [
+    2000,
+    1545
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "buga-facade-640.webp",
+   "buga-facade-1280.webp",
+   "buga-facade-1920.webp",
+   "buga-facade-mobile-640.webp",
+   "buga-facade-mobile-1080.webp"
+  ],
+  "poids": {
+   "buga-facade-640.webp": 30400,
+   "buga-facade-1280.webp": 91386,
+   "buga-facade-1920.webp": 163254,
+   "buga-facade-mobile-640.webp": 44412,
+   "buga-facade-mobile-1080.webp": 85774
+  },
+  "media": "c.media({ nom: 'buga-facade', alt: \"Le Buffet de la Gare des Avants à la tombée de la nuit, fenêtres éclairées dans la neige\", cadrage: '51% 50%', cadrageMobile: '50% 52%', sizes: '100vw' })"
+ },
+ "buga-epicerie": {
+  "nom": "buga-epicerie",
+  "source": "recu/antonuccio-wieland-architectes-epfl-63.jpg",
+  "role": "carte-service",
+  "alt": "L'épicerie du Buffet de la Gare, étagères en bois clair sous le plafond peint",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "ca6b5a95fbf856b3",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "44% 50%",
+  "sujet": {
+   "x": 27.9,
+   "y": 34.1,
+   "l": 32.4,
+   "h": 32.3
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.32,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.22,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.2,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.18,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 91,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1545
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "buga-epicerie-480.webp",
+   "buga-epicerie-640.webp",
+   "buga-epicerie-1168.webp"
+  ],
+  "poids": {
+   "buga-epicerie-480.webp": 24008,
+   "buga-epicerie-640.webp": 37112,
+   "buga-epicerie-1168.webp": 91416
+  },
+  "media": "c.media({ nom: 'buga-epicerie', alt: \"L'épicerie du Buffet de la Gare, étagères en bois clair sous le plafond peint\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "buga-comptoir": {
+  "nom": "buga-comptoir",
+  "source": "recu/antonuccio-wieland-architectes-epfl-56.jpg",
+  "role": "portrait",
+  "alt": "Comptoir en bois perforé du Buffet de la Gare",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "524af1b0dcbfa3d6",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": null,
+  "cadrage": "41% 38%",
+  "sujet": {
+   "x": 26.6,
+   "y": 25.9,
+   "l": 42.9,
+   "h": 17.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.52,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.3,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.22,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.18,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 92,
+   "width": 1600,
+   "height": 1600,
+   "source": [
+    1600,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "buga-comptoir-480.webp",
+   "buga-comptoir-640.webp",
+   "buga-comptoir-784.webp"
+  ],
+  "poids": {
+   "buga-comptoir-480.webp": 28224,
+   "buga-comptoir-640.webp": 42202,
+   "buga-comptoir-784.webp": 55810
+  },
+  "media": "c.media({ nom: 'buga-comptoir', alt: \"Comptoir en bois perforé du Buffet de la Gare\", cadrage: '41% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "buga-salle": {
+  "nom": "buga-salle",
+  "source": "recu/antonuccio-wieland-architectes-epfl-65.jpg",
+  "role": "carte-service",
+  "alt": "Salle boisée du Buffet de la Gare ouverte sur la neige",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "1cf946d53cdd90d8",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "47% 50%",
+  "sujet": {
+   "x": 26.5,
+   "y": 37,
+   "l": 39.7,
+   "h": 25.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.53,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.27,
+    "ton": "sombre"
+   },
+   {
+    "cote": "droite",
+    "score": 0.22,
+    "ton": "sombre"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.21,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 75,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1545
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "buga-salle-480.webp",
+   "buga-salle-640.webp",
+   "buga-salle-1168.webp"
+  ],
+  "poids": {
+   "buga-salle-480.webp": 24804,
+   "buga-salle-640.webp": 40586,
+   "buga-salle-1168.webp": 107474
+  },
+  "media": "c.media({ nom: 'buga-salle', alt: \"Salle boisée du Buffet de la Gare ouverte sur la neige\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "buga-expo": {
+  "nom": "buga-expo",
+  "source": "recu/antonuccio-wieland-architectes-epfl-57.jpg",
+  "role": "portrait",
+  "alt": "Mobilier modulable et panneaux d'exposition dans la salle du Buffet",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "b5ca96dceca568ae",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": null,
+  "cadrage": "51% 39%",
+  "sujet": {
+   "x": 21.3,
+   "y": 22.4,
+   "l": 60.1,
+   "h": 57.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.36,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.2,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.13,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.12,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 400,
+   "width": 1600,
+   "height": 1600,
+   "source": [
+    1600,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "buga-expo-480.webp",
+   "buga-expo-640.webp",
+   "buga-expo-784.webp"
+  ],
+  "poids": {
+   "buga-expo-480.webp": 31226,
+   "buga-expo-640.webp": 49642,
+   "buga-expo-784.webp": 69254
+  },
+  "media": "c.media({ nom: 'buga-expo', alt: \"Mobilier modulable et panneaux d'exposition dans la salle du Buffet\", cadrage: '51% 39%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "tope-tour": {
+  "nom": "tope-tour",
+  "source": "recu/antonuccio-wieland-architectes-epfl-75.jpg",
+  "role": "portrait",
+  "alt": "La tour d'habitation de Villeneuve rénovée, balcons neufs et loggias",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "c4228511bbe5c404",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 52%"
+  },
+  "cadrage": "57% 40%",
+  "sujet": {
+   "x": 6.5,
+   "y": 0,
+   "l": 91.2,
+   "h": 99.8
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.28,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.15,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 400,
+   "width": 1600,
+   "height": 1600,
+   "source": [
+    1600,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "tope-tour-480.webp",
+   "tope-tour-640.webp",
+   "tope-tour-784.webp",
+   "tope-tour-mobile-640.webp",
+   "tope-tour-mobile-1080.webp"
+  ],
+  "poids": {
+   "tope-tour-480.webp": 41048,
+   "tope-tour-640.webp": 68566,
+   "tope-tour-784.webp": 97938,
+   "tope-tour-mobile-640.webp": 81670,
+   "tope-tour-mobile-1080.webp": 216440
+  },
+  "media": "c.media({ nom: 'tope-tour', alt: \"La tour d'habitation de Villeneuve rénovée, balcons neufs et loggias\", cadrage: '57% 40%', cadrageMobile: '50% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "tope-paysage": {
+  "nom": "tope-paysage",
+  "source": "recu/antonuccio-wieland-architectes-epfl-76.jpg",
+  "role": "section-fond",
+  "alt": "La tour de Villeneuve rénovée entre les vignes et les montagnes",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "a1060169a3c8b245",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 45%"
+  },
+  "cadrage": "50% 46%",
+  "sujet": {
+   "x": 31.5,
+   "y": 7.6,
+   "l": 39.9,
+   "h": 92.4
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.42,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.24,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.16,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 179,
+   "width": 2000,
+   "height": 1125,
+   "source": [
+    2000,
+    1545
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "tope-paysage-640.webp",
+   "tope-paysage-1280.webp",
+   "tope-paysage-1920.webp",
+   "tope-paysage-mobile-640.webp",
+   "tope-paysage-mobile-1080.webp"
+  ],
+  "poids": {
+   "tope-paysage-640.webp": 50712,
+   "tope-paysage-1280.webp": 186434,
+   "tope-paysage-1920.webp": 287190,
+   "tope-paysage-mobile-640.webp": 118200,
+   "tope-paysage-mobile-1080.webp": 253916
+  },
+  "media": "c.media({ nom: 'tope-paysage', alt: \"La tour de Villeneuve rénovée entre les vignes et les montagnes\", cadrage: '50% 46%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+ },
+ "tope-facade": {
+  "nom": "tope-facade",
+  "source": "recu/news-19.jpg",
+  "role": "carte-service",
+  "alt": "Façade rénovée de la tour de Villeneuve sous le ciel bleu",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "82055270a63c7aa0",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "48% 50%",
+  "sujet": {
+   "x": 16.2,
+   "y": 3.9,
+   "l": 67.2,
+   "h": 96.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.48,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.21,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.19,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.03,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 374,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "tope-facade-480.webp",
+   "tope-facade-640.webp",
+   "tope-facade-1168.webp"
+  ],
+  "poids": {
+   "tope-facade-480.webp": 28694,
+   "tope-facade-640.webp": 51134,
+   "tope-facade-1168.webp": 168172
+  },
+  "media": "c.media({ nom: 'tope-facade', alt: \"Façade rénovée de la tour de Villeneuve sous le ciel bleu\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "tope-axo": {
+  "nom": "tope-axo",
+  "source": "recu/news-20.png",
+  "role": "vignette",
+  "alt": "Schéma de l'assainissement énergétique de la tour",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "1b12930edef3aa25",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1280
+  ],
+  "mobile": null,
+  "cadrage": "43% 50%",
+  "sujet": {
+   "x": 29.1,
+   "y": 31.2,
+   "l": 27.1,
+   "h": 47.3
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.97,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.95,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.86,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.82,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 83,
+   "width": 1417,
+   "height": 945,
+   "source": [
+    1417,
+    1134
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "tope-axo-480.webp",
+   "tope-axo-640.webp",
+   "tope-axo-1280.webp"
+  ],
+  "poids": {
+   "tope-axo-480.webp": 14482,
+   "tope-axo-640.webp": 21892,
+   "tope-axo-1280.webp": 58286
+  },
+  "media": "c.media({ nom: 'tope-axo', alt: \"Schéma de l'assainissement énergétique de la tour\", cadrage: '43% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+ },
+ "tope-chantier": {
+  "nom": "tope-chantier",
+  "source": "recu/news-7.jpg",
+  "role": "carte-service",
+  "alt": "La tour de Villeneuve sous échafaudage pendant le chantier",
+  "grok": false,
+  "mention": null,
+  "beaute": 3,
+  "empreinte": "1829bdcf684699d1",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "44% 50%",
+  "sujet": {
+   "x": 7.3,
+   "y": 0,
+   "l": 75.3,
+   "h": 100
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.24,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.09,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.01,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 307,
+   "width": 1480,
+   "height": 987,
+   "source": [
+    1480,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "tope-chantier-480.webp",
+   "tope-chantier-640.webp",
+   "tope-chantier-1168.webp"
+  ],
+  "poids": {
+   "tope-chantier-480.webp": 49298,
+   "tope-chantier-640.webp": 82474,
+   "tope-chantier-1168.webp": 234416
+  },
+  "media": "c.media({ nom: 'tope-chantier', alt: \"La tour de Villeneuve sous échafaudage pendant le chantier\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "wepe-foret": {
+  "nom": "wepe-foret",
+  "source": "recu/projets-7.jpg",
+  "role": "section-fond",
+  "alt": "L'extension sur pilotis en bois sombre, posée dans la pente sous les arbres",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "3b7fc353cb629c57",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "44% 54%"
+  },
+  "cadrage": "52% 50%",
+  "sujet": {
+   "x": 36,
+   "y": 15.6,
+   "l": 38.6,
+   "h": 60.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "droite",
+    "score": 0.25,
+    "ton": "sombre"
+   },
+   {
+    "cote": "haut",
+    "score": 0.24,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.22,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.21,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 209,
+   "width": 2000,
+   "height": 1125,
+   "source": [
+    2000,
+    1429
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "wepe-foret-640.webp",
+   "wepe-foret-1280.webp",
+   "wepe-foret-1920.webp",
+   "wepe-foret-mobile-640.webp",
+   "wepe-foret-mobile-1080.webp"
+  ],
+  "poids": {
+   "wepe-foret-640.webp": 69660,
+   "wepe-foret-1280.webp": 248138,
+   "wepe-foret-1920.webp": 341028,
+   "wepe-foret-mobile-640.webp": 164268,
+   "wepe-foret-mobile-1080.webp": 282098
+  },
+  "media": "c.media({ nom: 'wepe-foret', alt: \"L'extension sur pilotis en bois sombre, posée dans la pente sous les arbres\", cadrage: '52% 50%', cadrageMobile: '44% 54%', sizes: '100vw' })"
+ },
+ "wepe-volume": {
+  "nom": "wepe-volume",
+  "source": "recu/projets-8.jpg",
+  "role": "portrait",
+  "alt": "Volume en bois sur pilotis entre les branches",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "c3f08d4b2e3c2770",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": null,
+  "cadrage": "50% 38%",
+  "sujet": {
+   "x": 23.6,
+   "y": 13.8,
+   "l": 51.6,
+   "h": 51.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "droite",
+    "score": 0.27,
+    "ton": "sombre"
+   },
+   {
+    "cote": "haut",
+    "score": 0.26,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.25,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.18,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 477,
+   "width": 1429,
+   "height": 1429,
+   "source": [
+    1429,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "wepe-volume-480.webp",
+   "wepe-volume-640.webp",
+   "wepe-volume-784.webp"
+  ],
+  "poids": {
+   "wepe-volume-480.webp": 64812,
+   "wepe-volume-640.webp": 111972,
+   "wepe-volume-784.webp": 164414
+  },
+  "media": "c.media({ nom: 'wepe-volume', alt: \"Volume en bois sur pilotis entre les branches\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "wepe-hiver": {
+  "nom": "wepe-hiver",
+  "source": "recu/news.jpg",
+  "role": "portrait",
+  "alt": "L'extension en bois dans la neige",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "4ac9ac98a54462d3",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": null,
+  "cadrage": "39% 40%",
+  "sujet": {
+   "x": 10.7,
+   "y": 12.8,
+   "l": 38.2,
+   "h": 69.5
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.22,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.21,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.2,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.07,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 500,
+   "width": 1500,
+   "height": 1500,
+   "source": [
+    1500,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "wepe-hiver-480.webp",
+   "wepe-hiver-640.webp",
+   "wepe-hiver-784.webp"
+  ],
+  "poids": {
+   "wepe-hiver-480.webp": 57028,
+   "wepe-hiver-640.webp": 97280,
+   "wepe-hiver-784.webp": 142744
+  },
+  "media": "c.media({ nom: 'wepe-hiver', alt: \"L'extension en bois dans la neige\", cadrage: '39% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "babl-rendu": {
+  "nom": "babl-rendu",
+  "source": "recu/antonuccio-wieland-architectes-epfl-21.jpg",
+  "role": "carte-service",
+  "alt": "Image du projet lauréat pour le collège de Bahyse, façades et stores roses",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "454bb3953ec19a6b",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "56% 61%",
+  "sujet": {
+   "x": 31.6,
+   "y": 24,
+   "l": 66.3,
+   "h": 57.5
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.47,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.22,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.16,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.04,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 73,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1406
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "babl-rendu-480.webp",
+   "babl-rendu-640.webp",
+   "babl-rendu-1168.webp"
+  ],
+  "poids": {
+   "babl-rendu-480.webp": 30522,
+   "babl-rendu-640.webp": 52634,
+   "babl-rendu-1168.webp": 154916
+  },
+  "media": "c.media({ nom: 'babl-rendu', alt: \"Image du projet lauréat pour le collège de Bahyse, façades et stores roses\", cadrage: '56% 61%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "babl-terrain": {
+  "nom": "babl-terrain",
+  "source": "recu/antonuccio-wieland-architectes-epfl-22.jpg",
+  "role": "carte-service",
+  "alt": "Le collège de Bahyse et son terrain de sport, image du concours",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "b542384890a381da",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "43% 61%",
+  "sujet": {
+   "x": 6.5,
+   "y": 46.8,
+   "l": 60.2,
+   "h": 27.7
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.44,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.21,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.19,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.17,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 73,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1406
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "babl-terrain-480.webp",
+   "babl-terrain-640.webp",
+   "babl-terrain-1168.webp"
+  ],
+  "poids": {
+   "babl-terrain-480.webp": 24450,
+   "babl-terrain-640.webp": 40136,
+   "babl-terrain-1168.webp": 113296
+  },
+  "media": "c.media({ nom: 'babl-terrain', alt: \"Le collège de Bahyse et son terrain de sport, image du concours\", cadrage: '43% 61%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "coli-rendu": {
+  "nom": "coli-rendu",
+  "source": "recu/antonuccio-wieland-architectes-epfl-36.jpg",
+  "role": "carte-service",
+  "alt": "Image du concours de Liddes, 3e prix : bâtiment en bois brûlé et camion de pompiers",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "5b23cc1ad122cc3b",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "56% 63%",
+  "sujet": {
+   "x": 17.6,
+   "y": 48.6,
+   "l": 69.1,
+   "h": 28.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.55,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.37,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.25,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 81,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "coli-rendu-480.webp",
+   "coli-rendu-640.webp",
+   "coli-rendu-1168.webp"
+  ],
+  "poids": {
+   "coli-rendu-480.webp": 17870,
+   "coli-rendu-640.webp": 32332,
+   "coli-rendu-1168.webp": 115550
+  },
+  "media": "c.media({ nom: 'coli-rendu', alt: \"Image du concours de Liddes, 3e prix : bâtiment en bois brûlé et camion de pompiers\", cadrage: '56% 63%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "sasi-rendu": {
+  "nom": "sasi-rendu",
+  "source": "recu/antonuccio-wieland-architectes-epfl-71.jpg",
+  "role": "carte-service",
+  "alt": "Image du concours du foyer St-Raphaël, entrée contre le bloc rocheux",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "ac4c266a3bb1d990",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "50% 63%",
+  "sujet": {
+   "x": 15.1,
+   "y": 36.4,
+   "l": 65.9,
+   "h": 53
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.47,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.22,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.17,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.12,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 167,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1500
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "sasi-rendu-480.webp",
+   "sasi-rendu-640.webp",
+   "sasi-rendu-1168.webp"
+  ],
+  "poids": {
+   "sasi-rendu-480.webp": 31228,
+   "sasi-rendu-640.webp": 57182,
+   "sasi-rendu-1168.webp": 192344
+  },
+  "media": "c.media({ nom: 'sasi-rendu', alt: \"Image du concours du foyer St-Raphaël, entrée contre le bloc rocheux\", cadrage: '50% 63%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "ajne-rendu": {
+  "nom": "ajne-rendu",
+  "source": "recu/antonuccio-wieland-architectes-epfl-31.jpg",
+  "role": "carte-service",
+  "alt": "Image du concours de l'auberge de jeunesse, hall avec voyageurs",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "a11d96a91c35ab18",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "54% 48%",
+  "sujet": {
+   "x": 24.8,
+   "y": 38.2,
+   "l": 59.5,
+   "h": 20.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.63,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.39,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.3,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.29,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 122,
+   "top": 0,
+   "width": 1878,
+   "height": 1252,
+   "source": [
+    2000,
+    1252
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "ajne-rendu-480.webp",
+   "ajne-rendu-640.webp",
+   "ajne-rendu-1168.webp"
+  ],
+  "poids": {
+   "ajne-rendu-480.webp": 16198,
+   "ajne-rendu-640.webp": 25938,
+   "ajne-rendu-1168.webp": 79202
+  },
+  "media": "c.media({ nom: 'ajne-rendu', alt: \"Image du concours de l'auberge de jeunesse, hall avec voyageurs\", cadrage: '54% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "ver-villa": {
+  "nom": "ver-villa",
+  "source": "recu/antonuccio-wieland-architectes-epfl-88.jpg",
+  "role": "carte-service",
+  "alt": "La villa Vermont à Genève, volets verts et grand saule",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "827551721d9fc9ee",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "43% 44%",
+  "sujet": {
+   "x": 9.8,
+   "y": 14.5,
+   "l": 49.2,
+   "h": 53.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.31,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.28,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.19,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.13,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 0,
+   "width": 1097,
+   "height": 731,
+   "source": [
+    1168,
+    731
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [
+   "agrandie 1,06 fois (source de 1097 px après recadrage)"
+  ],
+  "fichiers": [
+   "ver-villa-480.webp",
+   "ver-villa-640.webp",
+   "ver-villa-1168.webp"
+  ],
+  "poids": {
+   "ver-villa-480.webp": 54696,
+   "ver-villa-640.webp": 100380,
+   "ver-villa-1168.webp": 294714
+  },
+  "media": "c.media({ nom: 'ver-villa', alt: \"La villa Vermont à Genève, volets verts et grand saule\", cadrage: '43% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "utt-tour": {
+  "nom": "utt-tour",
+  "source": "recu/antonuccio-wieland-architectes-epfl-73.jpg",
+  "role": "carte-service",
+  "alt": "La tour en bois de l'extension industrielle, bardage gris",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "f9ea1fbc5f1e326e",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "50% 58%",
+  "sujet": {
+   "x": 7.6,
+   "y": 14.2,
+   "l": 91.2,
+   "h": 85.8
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.44,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.24,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.19,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.13,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 122,
+   "top": 0,
+   "width": 1877,
+   "height": 1251,
+   "source": [
+    2000,
+    1251
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "utt-tour-480.webp",
+   "utt-tour-640.webp",
+   "utt-tour-1168.webp"
+  ],
+  "poids": {
+   "utt-tour-480.webp": 10442,
+   "utt-tour-640.webp": 17186,
+   "utt-tour-1168.webp": 47552
+  },
+  "media": "c.media({ nom: 'utt-tour', alt: \"La tour en bois de l'extension industrielle, bardage gris\", cadrage: '50% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "fast-chambre": {
+  "nom": "fast-chambre",
+  "source": "recu/antonuccio-wieland-architectes-epfl-25.jpg",
+  "role": "carte-service",
+  "alt": "La suite parentale : le mur en chêne réunit lit, niches et rangements",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "db2c84baabbfc02c",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "55% 54%",
+  "sujet": {
+   "x": 27.9,
+   "y": 39.4,
+   "l": 54.4,
+   "h": 28
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.51,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.49,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.47,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.32,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 74,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1407
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "fast-chambre-480.webp",
+   "fast-chambre-640.webp",
+   "fast-chambre-1168.webp"
+  ],
+  "poids": {
+   "fast-chambre-480.webp": 10106,
+   "fast-chambre-640.webp": 15340,
+   "fast-chambre-1168.webp": 38410
+  },
+  "media": "c.media({ nom: 'fast-chambre', alt: \"La suite parentale : le mur en chêne réunit lit, niches et rangements\", cadrage: '55% 54%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "fast-axo": {
+  "nom": "fast-axo",
+  "source": "recu/antonuccio-wieland-architectes-epfl-33.png",
+  "role": "vignette",
+  "alt": "Axonométrie de la suite parentale et de son mur en chêne",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "46ac5a7714bdb0b0",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1280
+  ],
+  "mobile": null,
+  "cadrage": "44% 50%",
+  "sujet": {
+   "x": 30.9,
+   "y": 32.3,
+   "l": 26.5,
+   "h": 35
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.63,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.61,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.57,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.49,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 37,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1674
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "fast-axo-480.webp",
+   "fast-axo-640.webp",
+   "fast-axo-1280.webp"
+  ],
+  "poids": {
+   "fast-axo-480.webp": 21340,
+   "fast-axo-640.webp": 32530,
+   "fast-axo-1280.webp": 90202
+  },
+  "media": "c.media({ nom: 'fast-axo', alt: \"Axonométrie de la suite parentale et de son mur en chêne\", cadrage: '44% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+ },
+ "bepu-sejour": {
+  "nom": "bepu-sejour",
+  "source": "recu/antonuccio-wieland-architectes-epfl-20.jpg",
+  "role": "carte-service",
+  "alt": "Séjour et meubles en chêne de l'appartement de Pully",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "1a5adaeed625aa4f",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "52% 43%",
+  "sujet": {
+   "x": 20,
+   "y": 32.4,
+   "l": 62.7,
+   "h": 22.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.66,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.57,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.55,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.33,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 125,
+   "top": 0,
+   "width": 1875,
+   "height": 1250,
+   "source": [
+    2000,
+    1250
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "bepu-sejour-480.webp",
+   "bepu-sejour-640.webp",
+   "bepu-sejour-1168.webp"
+  ],
+  "poids": {
+   "bepu-sejour-480.webp": 13056,
+   "bepu-sejour-640.webp": 20866,
+   "bepu-sejour-1168.webp": 55702
+  },
+  "media": "c.media({ nom: 'bepu-sejour', alt: \"Séjour et meubles en chêne de l'appartement de Pully\", cadrage: '52% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "labe-maison": {
+  "nom": "labe-maison",
+  "source": "recu/antonuccio-wieland-architectes-epfl-67.jpg",
+  "role": "carte-service",
+  "alt": "La maison vigneronne de 1772 à Veytaux, pierre et volets verts",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "60f78432c7376789",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "49% 49%",
+  "sujet": {
+   "x": 2.6,
+   "y": 15.2,
+   "l": 91.7,
+   "h": 75.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.13,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.01,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 0,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1429
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "labe-maison-480.webp",
+   "labe-maison-640.webp",
+   "labe-maison-1168.webp"
+  ],
+  "poids": {
+   "labe-maison-480.webp": 27048,
+   "labe-maison-640.webp": 44982,
+   "labe-maison-1168.webp": 126462
+  },
+  "media": "c.media({ nom: 'labe-maison', alt: \"La maison vigneronne de 1772 à Veytaux, pierre et volets verts\", cadrage: '49% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "labe-grenier": {
+  "nom": "labe-grenier",
+  "source": "recu/news-11.jpg",
+  "role": "carte-service",
+  "alt": "Le grenier de la maison vigneronne avant les travaux",
+  "grok": false,
+  "mention": null,
+  "beaute": 3,
+  "empreinte": "7465824afc00ed92",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "59% 50%",
+  "sujet": {
+   "x": 47.4,
+   "y": 42.8,
+   "l": 26,
+   "h": 27.8
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.28,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.27,
+    "ton": "sombre"
+   },
+   {
+    "cote": "droite",
+    "score": 0.26,
+    "ton": "sombre"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.24,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 477,
+   "width": 1750,
+   "height": 1167,
+   "source": [
+    1750,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "labe-grenier-480.webp",
+   "labe-grenier-640.webp",
+   "labe-grenier-1168.webp"
+  ],
+  "poids": {
+   "labe-grenier-480.webp": 34728,
+   "labe-grenier-640.webp": 63874,
+   "labe-grenier-1168.webp": 213450
+  },
+  "media": "c.media({ nom: 'labe-grenier', alt: \"Le grenier de la maison vigneronne avant les travaux\", cadrage: '59% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "associes": {
+  "nom": "associes",
+  "source": "recu/antonuccio-wieland-architectes-epfl.jpg",
+  "role": "portrait",
+  "alt": "Alyssa Antonuccio et Fabian Wieland",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "1871cbc3939507ae",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 34%"
+  },
+  "cadrage": "50% 34%",
+  "sujet": {
+   "x": 0,
+   "y": 0,
+   "l": 100,
+   "h": 78.5
+  },
+  "zones_calmes": [
+   {
+    "cote": "gauche",
+    "score": 0.4,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.4,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.3,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.28,
+    "ton": "sombre"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 294,
+   "top": 0,
+   "width": 1333,
+   "height": 1333,
+   "source": [
+    2000,
+    1333
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "associes-480.webp",
+   "associes-640.webp",
+   "associes-784.webp",
+   "associes-mobile-640.webp",
+   "associes-mobile-1080.webp"
+  ],
+  "poids": {
+   "associes-480.webp": 10132,
+   "associes-640.webp": 15022,
+   "associes-784.webp": 19960,
+   "associes-mobile-640.webp": 18288,
+   "associes-mobile-1080.webp": 35426
+  },
+  "media": "c.media({ nom: 'associes', alt: \"Alyssa Antonuccio et Fabian Wieland\", cadrage: '50% 34%', cadrageMobile: '50% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "associes-travail": {
+  "nom": "associes-travail",
+  "source": "recu/antonuccio-wieland-architectes-epfl-95.jpg",
+  "role": "carte-service",
+  "alt": "Les deux associés au travail dans le bureau",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "8c854be531b03ed8",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "50% 35%",
+  "sujet": {
+   "x": 14.7,
+   "y": 19.6,
+   "l": 27.4,
+   "h": 54
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.32,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.18,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.11,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 63,
+   "top": 0,
+   "width": 1835,
+   "height": 1223,
+   "source": [
+    2000,
+    1223
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "associes-travail-480.webp",
+   "associes-travail-640.webp",
+   "associes-travail-1168.webp"
+  ],
+  "poids": {
+   "associes-travail-480.webp": 15044,
+   "associes-travail-640.webp": 22998,
+   "associes-travail-1168.webp": 54936
+  },
+  "media": "c.media({ nom: 'associes-travail', alt: \"Les deux associés au travail dans le bureau\", cadrage: '50% 35%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "bureau-vitrine": {
+  "nom": "bureau-vitrine",
+  "source": "recu/news-16.jpg",
+  "role": "portrait",
+  "alt": "La vitrine du bureau au logo a·w·ar",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "ce044f9a20f45f52",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   640,
+   784
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 55%"
+  },
+  "cadrage": "52% 54%",
+  "sujet": {
+   "x": 21.6,
+   "y": 24,
+   "l": 57.8,
+   "h": 56.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.17,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.14,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.14,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.11,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 37,
+   "width": 1963,
+   "height": 1963,
+   "source": [
+    1963,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "bureau-vitrine-480.webp",
+   "bureau-vitrine-640.webp",
+   "bureau-vitrine-784.webp",
+   "bureau-vitrine-mobile-640.webp",
+   "bureau-vitrine-mobile-1080.webp"
+  ],
+  "poids": {
+   "bureau-vitrine-480.webp": 27616,
+   "bureau-vitrine-640.webp": 46698,
+   "bureau-vitrine-784.webp": 66374,
+   "bureau-vitrine-mobile-640.webp": 84318,
+   "bureau-vitrine-mobile-1080.webp": 173352
+  },
+  "media": "c.media({ nom: 'bureau-vitrine', alt: \"La vitrine du bureau au logo a·w·ar\", cadrage: '52% 54%', cadrageMobile: '50% 55%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+ },
+ "maquette-reelle": {
+  "nom": "maquette-reelle",
+  "source": "recu/antonuccio-wieland-architectes-epfl-77.gif",
+  "role": "carte-service",
+  "alt": "Maquette d'étude d'une maison posée sur un socle orange",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "12b530eb13dbfd0e",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "51% 50%",
+  "sujet": {
+   "x": 14.9,
+   "y": 9.4,
+   "l": 80,
+   "h": 90.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.54,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.2,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.17,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.1,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 123,
+   "width": 1442,
+   "height": 961,
+   "source": [
+    1442,
+    1285
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "maquette-reelle-480.webp",
+   "maquette-reelle-640.webp",
+   "maquette-reelle-1168.webp"
+  ],
+  "poids": {
+   "maquette-reelle-480.webp": 15796,
+   "maquette-reelle-640.webp": 23686,
+   "maquette-reelle-1168.webp": 53568
+  },
+  "media": "c.media({ nom: 'maquette-reelle', alt: \"Maquette d'étude d'une maison posée sur un socle orange\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "chantier-demolition": {
+  "nom": "chantier-demolition",
+  "source": "recu/news-8.jpg",
+  "role": "carte-service",
+  "alt": "Démolition intérieure pendant un chantier de transformation",
+  "grok": false,
+  "mention": null,
+  "beaute": 3,
+  "empreinte": "1292c85f98f954e4",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   1168
+  ],
+  "mobile": null,
+  "cadrage": "52% 47%",
+  "sujet": {
+   "x": 36.6,
+   "y": 15.6,
+   "l": 55.2,
+   "h": 50
+  },
+  "zones_calmes": [
+   {
+    "cote": "gauche",
+    "score": 0.42,
+    "ton": "moyen"
+   },
+   {
+    "cote": "haut",
+    "score": 0.35,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.22,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 0,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1573
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "chantier-demolition-480.webp",
+   "chantier-demolition-640.webp",
+   "chantier-demolition-1168.webp"
+  ],
+  "poids": {
+   "chantier-demolition-480.webp": 13938,
+   "chantier-demolition-640.webp": 25102,
+   "chantier-demolition-1168.webp": 87380
+  },
+  "media": "c.media({ nom: 'chantier-demolition', alt: \"Démolition intérieure pendant un chantier de transformation\", cadrage: '52% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+ },
+ "viz-01": {
+  "nom": "viz-01",
+  "source": "recu/antonuccio-wieland-architectes-epfl-2.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : pré alpin, maison en bois clair et moutons",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "bfaa61b5dedcc68b",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "57% 50%",
+  "sujet": {
+   "x": 38.2,
+   "y": 29,
+   "l": 36.8,
+   "h": 44.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.68,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.58,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.37,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 614,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-01-480.webp",
+   "viz-01-640.webp",
+   "viz-01-960.webp"
+  ],
+  "poids": {
+   "viz-01-480.webp": 25516,
+   "viz-01-640.webp": 47842,
+   "viz-01-960.webp": 110360
+  },
+  "media": "c.media({ nom: 'viz-01', alt: \"Visualisation : pré alpin, maison en bois clair et moutons\", cadrage: '57% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-02": {
+  "nom": "viz-02",
+  "source": "recu/antonuccio-wieland-architectes-epfl-3.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : salle de restaurant sous un plafond en béton",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "f348a741102046bb",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "60% 52%",
+  "sujet": {
+   "x": 38.2,
+   "y": 40.7,
+   "l": 47.1,
+   "h": 21.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "gauche",
+    "score": 0.56,
+    "ton": "sombre"
+   },
+   {
+    "cote": "haut",
+    "score": 0.55,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.44,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.38,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 81,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-02-480.webp",
+   "viz-02-640.webp",
+   "viz-02-960.webp"
+  ],
+  "poids": {
+   "viz-02-480.webp": 12436,
+   "viz-02-640.webp": 19512,
+   "viz-02-960.webp": 36176
+  },
+  "media": "c.media({ nom: 'viz-02', alt: \"Visualisation : salle de restaurant sous un plafond en béton\", cadrage: '60% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-03": {
+  "nom": "viz-03",
+  "source": "recu/antonuccio-wieland-architectes-epfl-4.jpg",
+  "role": "ouverture",
+  "alt": "Visualisation : façade en bois au crépuscule",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "c5a9894ac1c5539f",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": {
+   "ratio": "9:16",
+   "largeurs": [
+    640,
+    1080
+   ],
+   "cadrage": "50% 63%"
+  },
+  "cadrage": "53% 50%",
+  "sujet": {
+   "x": 10.3,
+   "y": 8.5,
+   "l": 77.9,
+   "h": 78.4
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.72,
+    "ton": "moyen"
+   },
+   {
+    "cote": "droite",
+    "score": 0.58,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.32,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.31,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 698,
+   "width": 2000,
+   "height": 1125,
+   "source": [
+    2000,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-03-640.webp",
+   "viz-03-1280.webp",
+   "viz-03-1920.webp",
+   "viz-03-mobile-640.webp",
+   "viz-03-mobile-1080.webp"
+  ],
+  "poids": {
+   "viz-03-640.webp": 24758,
+   "viz-03-1280.webp": 84928,
+   "viz-03-1920.webp": 164118,
+   "viz-03-mobile-640.webp": 70782,
+   "viz-03-mobile-1080.webp": 177532
+  },
+  "media": "c.media({ nom: 'viz-03', alt: \"Visualisation : façade en bois au crépuscule\", cadrage: '53% 50%', cadrageMobile: '50% 63%', sizes: '100vw', priorite: true })"
+ },
+ "viz-04": {
+  "nom": "viz-04",
+  "source": "recu/antonuccio-wieland-architectes-epfl-5.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : maison de village dans un pré",
+  "grok": false,
+  "mention": null,
+  "beaute": 5,
+  "empreinte": "4c49af991761a398",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "47% 53%",
+  "sujet": {
+   "x": 26.4,
+   "y": 27.1,
+   "l": 51.2,
+   "h": 45.7
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.76,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.44,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.31,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.28,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 17,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1350
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-04-480.webp",
+   "viz-04-640.webp",
+   "viz-04-960.webp"
+  ],
+  "poids": {
+   "viz-04-480.webp": 21610,
+   "viz-04-640.webp": 38906,
+   "viz-04-960.webp": 85512
+  },
+  "media": "c.media({ nom: 'viz-04', alt: \"Visualisation : maison de village dans un pré\", cadrage: '47% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-05": {
+  "nom": "viz-05",
+  "source": "recu/antonuccio-wieland-architectes-epfl-6.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : séjour sous une charpente en bois",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "87f0e1436a606897",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "56% 50%",
+  "sujet": {
+   "x": 35.3,
+   "y": 28.1,
+   "l": 41.2,
+   "h": 46.4
+  },
+  "zones_calmes": [
+   {
+    "cote": "bas",
+    "score": 0.7,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.59,
+    "ton": "clair"
+   },
+   {
+    "cote": "haut",
+    "score": 0.58,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.53,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 274,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-05-480.webp",
+   "viz-05-640.webp",
+   "viz-05-960.webp"
+  ],
+  "poids": {
+   "viz-05-480.webp": 14162,
+   "viz-05-640.webp": 23500,
+   "viz-05-960.webp": 47500
+  },
+  "media": "c.media({ nom: 'viz-05', alt: \"Visualisation : séjour sous une charpente en bois\", cadrage: '56% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-06": {
+  "nom": "viz-06",
+  "source": "recu/antonuccio-wieland-architectes-epfl-8.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : hall lumineux d’un campus",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "4a8f4533a2a78b49",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "50% 48%",
+  "sujet": {
+   "x": 16.7,
+   "y": 38.2,
+   "l": 70.3,
+   "h": 19.1
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.75,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.7,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.68,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.44,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 183,
+   "top": 0,
+   "width": 1715,
+   "height": 1143,
+   "source": [
+    2000,
+    1143
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-06-480.webp",
+   "viz-06-640.webp",
+   "viz-06-960.webp"
+  ],
+  "poids": {
+   "viz-06-480.webp": 9542,
+   "viz-06-640.webp": 15244,
+   "viz-06-960.webp": 28728
+  },
+  "media": "c.media({ nom: 'viz-06', alt: \"Visualisation : hall lumineux d’un campus\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-07": {
+  "nom": "viz-07",
+  "source": "recu/antonuccio-wieland-architectes-epfl-9.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : maison familiale au milieu des vignes",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "17ed37131398826b",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "58% 50%",
+  "sujet": {
+   "x": 31.6,
+   "y": 22.9,
+   "l": 57.6,
+   "h": 45.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.64,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.35,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.32,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.24,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 40,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1413
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-07-480.webp",
+   "viz-07-640.webp",
+   "viz-07-960.webp"
+  ],
+  "poids": {
+   "viz-07-480.webp": 28798,
+   "viz-07-640.webp": 55234,
+   "viz-07-960.webp": 128860
+  },
+  "media": "c.media({ nom: 'viz-07', alt: \"Visualisation : maison familiale au milieu des vignes\", cadrage: '58% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-08": {
+  "nom": "viz-08",
+  "source": "recu/antonuccio-wieland-architectes-epfl-11.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : grand volume sous charpente avec escalier",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "c5cf560c60d12009",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "55% 50%",
+  "sujet": {
+   "x": 45.6,
+   "y": 20.8,
+   "l": 17.6,
+   "h": 54.6
+  },
+  "zones_calmes": [
+   {
+    "cote": "droite",
+    "score": 0.56,
+    "ton": "clair"
+   },
+   {
+    "cote": "haut",
+    "score": 0.49,
+    "ton": "moyen"
+   },
+   {
+    "cote": "bas",
+    "score": 0.49,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.41,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 55,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-08-480.webp",
+   "viz-08-640.webp",
+   "viz-08-960.webp"
+  ],
+  "poids": {
+   "viz-08-480.webp": 17804,
+   "viz-08-640.webp": 28904,
+   "viz-08-960.webp": 55756
+  },
+  "media": "c.media({ nom: 'viz-08', alt: \"Visualisation : grand volume sous charpente avec escalier\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-09": {
+  "nom": "viz-09",
+  "source": "recu/antonuccio-wieland-architectes-epfl-13.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : école claire et son préau",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "35e7bd731ffc009b",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "49% 72%",
+  "sujet": {
+   "x": 10.3,
+   "y": 59.5,
+   "l": 77.9,
+   "h": 24.9
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.87,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.46,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.39,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.12,
+    "ton": "moyen"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 82,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1415
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-09-480.webp",
+   "viz-09-640.webp",
+   "viz-09-960.webp"
+  ],
+  "poids": {
+   "viz-09-480.webp": 14050,
+   "viz-09-640.webp": 23964,
+   "viz-09-960.webp": 47370
+  },
+  "media": "c.media({ nom: 'viz-09', alt: \"Visualisation : école claire et son préau\", cadrage: '49% 72%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-10": {
+  "nom": "viz-10",
+  "source": "recu/antonuccio-wieland-architectes-epfl-14.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : salle de crèche en bois",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "66adb9b50d6b10f5",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "49% 50%",
+  "sujet": {
+   "x": 19.1,
+   "y": 33.9,
+   "l": 61.8,
+   "h": 31.2
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.57,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.53,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.51,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.44,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 26,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1414
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-10-480.webp",
+   "viz-10-640.webp",
+   "viz-10-960.webp"
+  ],
+  "poids": {
+   "viz-10-480.webp": 14668,
+   "viz-10-640.webp": 23080,
+   "viz-10-960.webp": 44252
+  },
+  "media": "c.media({ nom: 'viz-10', alt: \"Visualisation : salle de crèche en bois\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-11": {
+  "nom": "viz-11",
+  "source": "recu/antonuccio-wieland-architectes-epfl-15.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : village, église et prairie",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "40b36a2bed71bcad",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "36% 50%",
+  "sujet": {
+   "x": 25,
+   "y": 20.9,
+   "l": 22.1,
+   "h": 58.5
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.92,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.35,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.24,
+    "ton": "moyen"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.22,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 325,
+   "width": 2000,
+   "height": 1333,
+   "source": [
+    2000,
+    1710
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-11-480.webp",
+   "viz-11-640.webp",
+   "viz-11-960.webp"
+  ],
+  "poids": {
+   "viz-11-480.webp": 29748,
+   "viz-11-640.webp": 54098,
+   "viz-11-960.webp": 121380
+  },
+  "media": "c.media({ nom: 'viz-11', alt: \"Visualisation : village, église et prairie\", cadrage: '36% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ },
+ "viz-12": {
+  "nom": "viz-12",
+  "source": "recu/antonuccio-wieland-architectes-epfl-16.jpg",
+  "role": "galerie",
+  "alt": "Visualisation : intérieur aux arcades rose pâle",
+  "grok": false,
+  "mention": null,
+  "beaute": 4,
+  "empreinte": "27371d2659bcc8f7",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "mobile": null,
+  "cadrage": "37% 50%",
+  "sujet": {
+   "x": 15.1,
+   "y": 0.8,
+   "l": 34.5,
+   "h": 88.5
+  },
+  "zones_calmes": [
+   {
+    "cote": "haut",
+    "score": 0.81,
+    "ton": "clair"
+   },
+   {
+    "cote": "droite",
+    "score": 0.78,
+    "ton": "clair"
+   },
+   {
+    "cote": "bas",
+    "score": 0.53,
+    "ton": "clair"
+   },
+   {
+    "cote": "gauche",
+    "score": 0.51,
+    "ton": "clair"
+   }
+  ],
+  "zone_texte": null,
+  "recadrage": {
+   "left": 0,
+   "top": 314,
+   "width": 1999,
+   "height": 1333,
+   "source": [
+    1999,
+    2000
+   ]
+  },
+  "faible": false,
+  "raisons_faible": [],
+  "avertissements": [],
+  "fichiers": [
+   "viz-12-480.webp",
+   "viz-12-640.webp",
+   "viz-12-960.webp"
+  ],
+  "poids": {
+   "viz-12-480.webp": 6600,
+   "viz-12-640.webp": 9878,
+   "viz-12-960.webp": 23274
+  },
+  "media": "c.media({ nom: 'viz-12', alt: \"Visualisation : intérieur aux arcades rose pâle\", cadrage: '37% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+ }
+}

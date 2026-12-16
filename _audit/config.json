@@ -1,0 +1,51 @@
+{
+ "siteActuel": "www.aw-ar.ch",
+ "pagesTypes": [
+  "/",
+  "/projets",
+  "/bureau",
+  "/visualisations",
+  "/contact"
+ ],
+ "effets": [
+  "table-de-maquettes",
+  "cote",
+  "rangs",
+  "rendu-tuiles",
+  "rangee-images",
+  "jours-de-chantier",
+  "point-median",
+  "vingt",
+  "bande-photos",
+  "surface-cumulee",
+  "volet-portrait",
+  "demenagement",
+  "visionneuse-tuiles"
+ ],
+ "lieuxReels": [
+  "Vevey",
+  "Montreux",
+  "Blonay",
+  "St-Légier",
+  "Villeneuve",
+  "Veytaux",
+  "Les Avants",
+  "Sonzier",
+  "Vérossaz",
+  "Marly",
+  "Liddes",
+  "Sion",
+  "Villars-sur-Chamby",
+  "Pully",
+  "Chamoson",
+  "Clarens",
+  "Yverdon",
+  "Neuchâtel",
+  "Genève"
+ ],
+ "momentGestes": [
+  "[data-tourner=\"1\"]",
+  "[data-choix=\"1\"]",
+  "[data-filtre=\"concours\"]"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "20261216-173235-standard-cible-partiel",
+ "date": "2026-12-16T16:33:36.966Z",
+ "date_locale": "2026-12-16T17:33:36+01:00",
+ "niveau": "standard",
+ "pages": "/projets",
+ "etapes": [
+  "fichiers",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

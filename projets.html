@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projets · Antonuccio Wieland Architectes</title>
+<meta name="description" content="Les vingt projets du bureau : transformations, rénovations, constructions, concours et mandats d&#39;études parallèles, avec communes, années, surfaces et maîtres d&#39;ouvrage.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://antonuccio-wieland-maquette.vercel.app/projets">
+<style>:root{--fond:#F2F1ED;--texte:#1B1C1A;--voile-fond:#1B1C1A;--ouverture-fond:#1B1C1A;--menu-fond:#1B1C1A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Epilogue';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Epilogue secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F1ED">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antonuccio Wieland Architectes">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Projets · Antonuccio Wieland Architectes">
+<meta property="og:description" content="Les vingt projets du bureau : transformations, rénovations, constructions, concours et mandats d&#39;études parallèles, avec communes, années, surfaces et maîtres d&#39;ouvrage.">
+<meta property="og:url" content="https://antonuccio-wieland-maquette.vercel.app/projets">
+<meta property="og:image" content="https://antonuccio-wieland-maquette.vercel.app/assets/partage/projets-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La tour d&#39;habitation de Villeneuve rénovée par le bureau">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Antonuccio Wieland Architectes EPFL SIA Sàrl","url":"https://antonuccio-wieland-maquette.vercel.app/","email":"info@aw-ar.ch","telephone":"+41799134336","address":{"@type":"PostalAddress","streetAddress":"Place de l'Ancien-Port 2","postalCode":"1800","addressLocality":"Vevey","addressCountry":"CH"},"founder":[{"@type":"Person","name":"Alyssa Antonuccio"},{"@type":"Person","name":"Fabian Wieland"}],"foundingDate":"2022-01-01","taxID":"CHE-176.143.744","sameAs":["https://www.instagram.com/antonucciowieland"],"description":"Bureau d'architecture à Vevey : étude, développement et réalisation de projets et de concours d'architecture, visualisations."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="118" height="24"><span data-voile-libelle>Projets</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="196" height="40" data-ouverture-objet>
+  <p class="ouverture-nom">Antonuccio Wieland Architectes</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Architectes EPFL SIA · Vevey</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Antonuccio Wieland Architectes" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="108" height="22">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets" aria-current="page">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets" aria-current="page">Projets</a></li><li style="--i:2"><a href="/bureau" class="menu-lien" data-libelle="Le bureau">Le bureau</a></li><li style="--i:3"><a href="/visualisations" class="menu-lien" data-libelle="Visualisations">Visualisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+41799134336">Appeler +41 79 913 43 36</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="p-ouv" id="debut">
+  <div class="conteneur p-ouv-grille">
+    <p class="p-vingt" data-iris-centre aria-hidden="true"><span data-effet="vingt" class="p-vingt-n">20</span></p>
+    <div class="p-ouv-texte">
+      <p class="surtitre">Index des projets</p>
+      <h1 data-anime="lignes">Vingt projets depuis 2019.</h1>
+      <p class="masque-ecran-bas">Transformations, rénovations, constructions, concours et mandats d&#39;études : chaque fiche donne la commune, les années, le maître d&#39;ouvrage et les surfaces.</p>
+      <p class="p-ouv-actions"><a href="/contact#ecrire" class="bouton" data-libelle="Contact" data-action-principale>Parler de votre projet</a><span data-info-cle class="p-info">13 réalisations · 7 concours et mandats</span></p>
+    </div>
+  </div>
+  <div class="p-bande" data-galerie aria-hidden="true">
+    <div class="p-bande-piste" data-effet="bande-photos">
+      <figure class="media p-bande-carte" style="--cadrage:50% 46%;--cadrage-mobile:50% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tope-paysage-mobile-640.webp 640w, /assets/images/tope-paysage-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 22vw">
+    <img src="/assets/images/tope-paysage-1280.webp" srcset="/assets/images/tope-paysage-640.webp 640w, /assets/images/tope-paysage-1280.webp 1280w, /assets/images/tope-paysage-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:44% 50%">
+  <picture>
+    <img src="/assets/images/buga-epicerie-1168.webp" srcset="/assets/images/buga-epicerie-480.webp 480w, /assets/images/buga-epicerie-640.webp 640w, /assets/images/buga-epicerie-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:50% 38%">
+  <picture>
+    <img src="/assets/images/wepe-volume-784.webp" srcset="/assets/images/wepe-volume-480.webp 480w, /assets/images/wepe-volume-640.webp 640w, /assets/images/wepe-volume-784.webp 784w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:55% 54%">
+  <picture>
+    <img src="/assets/images/fast-chambre-1168.webp" srcset="/assets/images/fast-chambre-480.webp 480w, /assets/images/fast-chambre-640.webp 640w, /assets/images/fast-chambre-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:49% 49%">
+  <picture>
+    <img src="/assets/images/labe-maison-1168.webp" srcset="/assets/images/labe-maison-480.webp 480w, /assets/images/labe-maison-640.webp 640w, /assets/images/labe-maison-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:56% 61%">
+  <picture>
+    <img src="/assets/images/babl-rendu-1168.webp" srcset="/assets/images/babl-rendu-480.webp 480w, /assets/images/babl-rendu-640.webp 640w, /assets/images/babl-rendu-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:50% 58%">
+  <picture>
+    <img src="/assets/images/utt-tour-1168.webp" srcset="/assets/images/utt-tour-480.webp 480w, /assets/images/utt-tour-640.webp 640w, /assets/images/utt-tour-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-bande-carte" style="--cadrage:41% 38%">
+  <picture>
+    <img src="/assets/images/buga-comptoir-784.webp" srcset="/assets/images/buga-comptoir-480.webp 480w, /assets/images/buga-comptoir-640.webp 640w, /assets/images/buga-comptoir-784.webp 784w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="p-index conteneur" id="index">
+  <div class="p-outils" data-anime>
+    <div class="filtres" role="group" aria-label="Filtrer les projets">
+      <button type="button" class="filtre" data-pf="tous" aria-pressed="true">Tous <span>20</span></button>
+      <button type="button" class="filtre" data-pf="realisation" aria-pressed="false">Réalisations <span>13</span></button>
+      <button type="button" class="filtre" data-pf="concours" aria-pressed="false">Concours et mandats <span>7</span></button>
+      <button type="button" class="filtre" data-pf="en-cours" aria-pressed="false">En cours <span>2</span></button>
+    </div>
+    <p class="p-total" data-effet="surface-cumulee" style="--part:1"><span class="p-total-n" data-total>35 578</span> <span>m² de surface de plancher pour la sélection</span><span class="p-total-barre" aria-hidden="true"><span></span></span></p>
+  </div>
+  <p class="p-entete-liste" aria-hidden="true"><span>Code</span><span>Projet</span><span>Commune</span><span>Années</span><span>Surface</span></p>
+  <div class="p-liste">
+    <details class="p-fiche" id="p-reso" data-type="realisation" data-statut="en-cours" data-sp="245">
+      <summary class="p-ligne">
+        <span class="p-code">221_RESO</span>
+        <span class="p-titre">Transformation d&#39;un rural en deux logements <em class="p-encours">En cours</em></span>
+        <span class="p-commune">Sonzier</span>
+        <span class="p-annees">depuis 2024</span>
+        <span class="p-sp">245&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une rénovation low-tech, isolée par l&#39;intérieur, en propriété par étages. Chantier ouvert le 12 janvier 2026.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>245&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>650&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>En cours</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,68.0 85.6,77.0 70.0,86.0 54.4,77.0"/><polygon class="c-g" points="54.4,77.0 70.0,86.0 70.0,104.0 54.4,95.0"/><polygon class="c-d" points="70.0,86.0 85.6,77.0 85.6,95.0 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 245 m² · 15,7 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-java" data-type="realisation" data-statut="en-cours" data-sp="80">
+      <summary class="p-ligne">
+        <span class="p-code">214_JAVA</span>
+        <span class="p-titre">Réaffectation d&#39;une étable d&#39;alpage <em class="p-encours">En cours</em></span>
+        <span class="p-commune">Villars-sur-Chamby</span>
+        <span class="p-annees">en cours</span>
+        <span class="p-sp">80&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Sur les hauteurs de Montreux, l&#39;étable devient un studio et un bureau.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>80&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>En cours</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,83.4 78.9,88.6 70.0,93.7 61.1,88.6"/><polygon class="c-g" points="61.1,88.6 70.0,93.7 70.0,104.0 61.1,98.9"/><polygon class="c-d" points="70.0,93.7 78.9,88.6 78.9,98.9 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 80 m² · 8,9 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-bame" data-type="concours" data-statut="termine" data-sp="3700">
+      <summary class="p-ligne">
+        <span class="p-code">228_BAME</span>
+        <span class="p-titre">Mandat d&#39;études parallèles pour le site scolaire de Bahyse</span>
+        <span class="p-commune">Blonay - St-Légier</span>
+        <span class="p-annees">2025</span>
+        <span class="p-sp">3 700&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un mandat d&#39;études parallèles : 3 700 m² de bâtiments et 5 200 m² de préaux.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Commune de Blonay - St-Légier</dd></div>
+            <div><dt>Surfaces nettes des bâtiments</dt><dd>3 700&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-35.9 130.6,-0.9 70.0,34.0 9.4,-0.9"/><polygon class="c-g" points="9.4,-0.9 70.0,34.0 70.0,104.0 9.4,69.0"/><polygon class="c-d" points="70.0,34.0 130.6,-0.9 130.6,69.0 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 700 m² · 60,8 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-tope" data-type="realisation" data-statut="termine" data-sp="4300">
+      <summary class="p-ligne">
+        <span class="p-code">223_TOPE</span>
+        <span class="p-titre">Rénovation et assainissement d&#39;une tour d&#39;habitation</span>
+        <span class="p-commune">Villeneuve</span>
+        <span class="p-annees">2023-2025</span>
+        <span class="p-sp">4 300&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une tour de 1968, 11 étages et 54 logements : les loggias rejoignent les appartements, de nouveaux balcons s&#39;ajoutent, l&#39;enveloppe est assainie. Environ 200 m² gagnés. Mandat issu d&#39;un concours sur invitation.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>SOCIM Riviera</dd></div>
+            <div><dt>SP</dt><dd>4 300&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>12 220&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:57% 40%;--cadrage-mobile:50% 52%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tope-tour-mobile-640.webp 640w, /assets/images/tope-tour-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 36vw">
+    <img src="/assets/images/tope-tour-784.webp" srcset="/assets/images/tope-tour-480.webp 480w, /assets/images/tope-tour-640.webp 640w, /assets/images/tope-tour-784.webp 784w" sizes="(max-width: 760px) 100vw, 36vw" alt="La tour d&#39;habitation de Villeneuve rénovée, balcons neufs et loggias" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:48% 50%">
+  <picture>
+    <img src="/assets/images/tope-facade-1168.webp" srcset="/assets/images/tope-facade-480.webp 480w, /assets/images/tope-facade-640.webp 640w, /assets/images/tope-facade-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 18vw" alt="Façade rénovée de la tour de Villeneuve sous le ciel bleu" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--2" style="--cadrage:43% 50%">
+  <picture>
+    <img src="/assets/images/tope-axo-1280.webp" srcset="/assets/images/tope-axo-480.webp 480w, /assets/images/tope-axo-640.webp 640w, /assets/images/tope-axo-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 18vw" alt="Schéma de l&#39;assainissement énergétique de la tour" width="1280" height="854" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-labe" data-type="realisation" data-statut="termine" data-sp="255">
+      <summary class="p-ligne">
+        <span class="p-code">222_LABE</span>
+        <span class="p-titre">Rénovation lourde et transformation d&#39;un grenier en logement</span>
+        <span class="p-commune">Veytaux</span>
+        <span class="p-annees">2024-2025</span>
+        <span class="p-sp">255&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un duplex de 5,5 pièces dans une maison vigneronne de 1772.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>255&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>620&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:49% 49%">
+  <picture>
+    <img src="/assets/images/labe-maison-1168.webp" srcset="/assets/images/labe-maison-480.webp 480w, /assets/images/labe-maison-640.webp 640w, /assets/images/labe-maison-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="La maison vigneronne de 1772 à Veytaux, pierre et volets verts" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:59% 50%">
+  <picture>
+    <img src="/assets/images/labe-grenier-1168.webp" srcset="/assets/images/labe-grenier-480.webp 480w, /assets/images/labe-grenier-640.webp 640w, /assets/images/labe-grenier-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 18vw" alt="Le grenier de la maison vigneronne avant les travaux" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-wepe" data-type="realisation" data-statut="termine" data-sp="75">
+      <summary class="p-ligne">
+        <span class="p-code">217_WEPE</span>
+        <span class="p-titre">Extension double d&#39;une maison</span>
+        <span class="p-commune">Blonay - St-Légier</span>
+        <span class="p-annees">2023-2025</span>
+        <span class="p-sp">75&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Deux volumes légers sur pilotis, un rez vitré : la pente et les racines des arbres sont préservées. Permis le 5 novembre 2024, fin de chantier le 1er décembre 2025.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>75&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>245&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:52% 50%;--cadrage-mobile:44% 54%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/wepe-foret-mobile-640.webp 640w, /assets/images/wepe-foret-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 36vw">
+    <img src="/assets/images/wepe-foret-1280.webp" srcset="/assets/images/wepe-foret-640.webp 640w, /assets/images/wepe-foret-1280.webp 1280w, /assets/images/wepe-foret-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 36vw" alt="L&#39;extension sur pilotis en bois sombre, posée dans la pente sous les arbres" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:39% 40%">
+  <picture>
+    <img src="/assets/images/wepe-hiver-784.webp" srcset="/assets/images/wepe-hiver-480.webp 480w, /assets/images/wepe-hiver-640.webp 640w, /assets/images/wepe-hiver-784.webp 784w" sizes="(max-width: 760px) 50vw, 18vw" alt="L&#39;extension en bois dans la neige" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-buga" data-type="realisation" data-statut="termine" data-sp="255">
+      <summary class="p-ligne">
+        <span class="p-code">211_BUGA</span>
+        <span class="p-titre">Transformation du Buffet de la Gare</span>
+        <span class="p-commune">Les Avants</span>
+        <span class="p-annees">2023-2025</span>
+        <span class="p-sp">255&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un espace à plusieurs usages, épicerie, relais touristique et exposition, avec un mobilier modulable. Fin de chantier le 1er décembre 2025.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Fondation de la Gare des Avants</dd></div>
+            <div><dt>SP</dt><dd>255&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>969&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:44% 50%">
+  <picture>
+    <img src="/assets/images/buga-epicerie-1168.webp" srcset="/assets/images/buga-epicerie-480.webp 480w, /assets/images/buga-epicerie-640.webp 640w, /assets/images/buga-epicerie-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="L&#39;épicerie du Buffet de la Gare, étagères en bois clair sous le plafond peint" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:41% 38%">
+  <picture>
+    <img src="/assets/images/buga-comptoir-784.webp" srcset="/assets/images/buga-comptoir-480.webp 480w, /assets/images/buga-comptoir-640.webp 640w, /assets/images/buga-comptoir-784.webp 784w" sizes="(max-width: 760px) 50vw, 18vw" alt="Comptoir en bois perforé du Buffet de la Gare" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--2" style="--cadrage:47% 50%">
+  <picture>
+    <img src="/assets/images/buga-salle-1168.webp" srcset="/assets/images/buga-salle-480.webp 480w, /assets/images/buga-salle-640.webp 640w, /assets/images/buga-salle-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 18vw" alt="Salle boisée du Buffet de la Gare ouverte sur la neige" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-babl" data-type="concours" data-statut="termine" data-sp="6754">
+      <summary class="p-ligne">
+        <span class="p-code">219_BABL</span>
+        <span class="p-titre">Agrandissement et assainissement du collège de Bahyse II + III <em class="p-prix">1er prix</em></span>
+        <span class="p-commune">Blonay - St-Légier</span>
+        <span class="p-annees">2023-2024</span>
+        <span class="p-sp">6 754&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Extension vers le nord, surélévation partielle, assainissement complet et panneaux photovoltaïques. 1er prix le 1er septembre 2023, avec Cristobal &amp; Delgado Architectes.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Commune de Blonay - St-Légier</dd></div>
+            <div><dt>SP</dt><dd>6 754&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>24 721&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:56% 61%">
+  <picture>
+    <img src="/assets/images/babl-rendu-1168.webp" srcset="/assets/images/babl-rendu-480.webp 480w, /assets/images/babl-rendu-640.webp 640w, /assets/images/babl-rendu-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Image du projet lauréat pour le collège de Bahyse, façades et stores roses" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:43% 61%">
+  <picture>
+    <img src="/assets/images/babl-terrain-1168.webp" srcset="/assets/images/babl-terrain-480.webp 480w, /assets/images/babl-terrain-640.webp 640w, /assets/images/babl-terrain-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 18vw" alt="Le collège de Bahyse et son terrain de sport, image du concours" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-cama" data-type="concours" data-statut="termine" data-sp="7845">
+      <summary class="p-ligne">
+        <span class="p-code">218_CAMA</span>
+        <span class="p-titre">Concours : caserne de pompiers et parking P+R</span>
+        <span class="p-commune">Marly</span>
+        <span class="p-annees">2023</span>
+        <span class="p-sp">7 845&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une caserne et un parking de 200 places.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Commune de Marly</dd></div>
+            <div><dt>SP</dt><dd>7 845&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>17 510&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-99.7 158.2,-48.8 70.0,2.1 -18.2,-48.8"/><polygon class="c-g" points="-18.2,-48.8 70.0,2.1 70.0,104.0 -18.2,53.1"/><polygon class="c-d" points="70.0,2.1 158.2,-48.8 158.2,53.1 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 7 845 m² · 88,6 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-coli" data-type="concours" data-statut="termine" data-sp="1900">
+      <summary class="p-ligne">
+        <span class="p-code">216_COLI</span>
+        <span class="p-titre">Concours : bâtiment pour services publics <em class="p-prix">3e prix</em></span>
+        <span class="p-commune">Liddes</span>
+        <span class="p-annees">2023</span>
+        <span class="p-sp">1 900&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un bâtiment en partie enterré, habillé de bois brûlé. 3e prix le 20 avril 2023, avec Nomad Architectes.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Commune de Liddes</dd></div>
+            <div><dt>SPB</dt><dd>1 900&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>9 600&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:56% 63%">
+  <picture>
+    <img src="/assets/images/coli-rendu-1168.webp" srcset="/assets/images/coli-rendu-480.webp 480w, /assets/images/coli-rendu-640.webp 640w, /assets/images/coli-rendu-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Image du concours de Liddes, 3e prix : bâtiment en bois brûlé et camion de pompiers" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-sasi" data-type="concours" data-statut="termine" data-sp="1335">
+      <summary class="p-ligne">
+        <span class="p-code">215_SASI</span>
+        <span class="p-titre">Concours : nouveau foyer St-Raphaël <em class="p-prix">2e tour</em></span>
+        <span class="p-commune">Sion</span>
+        <span class="p-annees">2023</span>
+        <span class="p-sp">1 335&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un foyer pour jeunes qui intègre un bloc rocheux et un jardin suspendu. Retenu pour le 2e tour, avec Nomad Architectes.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Association St-Raphaël</dd></div>
+            <div><dt>SP</dt><dd>1 335&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>4 800&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:50% 63%">
+  <picture>
+    <img src="/assets/images/sasi-rendu-1168.webp" srcset="/assets/images/sasi-rendu-480.webp 480w, /assets/images/sasi-rendu-640.webp 640w, /assets/images/sasi-rendu-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Image du concours du foyer St-Raphaël, entrée contre le bloc rocheux" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-mave" data-type="realisation" data-statut="termine" data-sp="182">
+      <summary class="p-ligne">
+        <span class="p-code">213_MAVE</span>
+        <span class="p-titre">Construction d&#39;une maison en face des Dents de Morcles</span>
+        <span class="p-commune">Vérossaz</span>
+        <span class="p-annees">2022</span>
+        <span class="p-sp">182&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une maison en bois, habillée d&#39;une façade en mélèze.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>182&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>616&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,73.0 83.4,80.7 70.0,88.5 56.6,80.7"/><polygon class="c-g" points="56.6,80.7 70.0,88.5 70.0,104.0 56.6,96.2"/><polygon class="c-d" points="70.0,88.5 83.4,80.7 83.4,96.2 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 182 m² · 13,5 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-fast" data-type="realisation" data-statut="termine" data-sp="45">
+      <summary class="p-ligne">
+        <span class="p-code">212_FAST</span>
+        <span class="p-titre">Réaménagement d&#39;une suite parentale</span>
+        <span class="p-commune">Montreux</span>
+        <span class="p-annees">2022</span>
+        <span class="p-sp">45&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un mur en chêne réunit le lit, les rangements et le dressing. Fin de chantier le 23 janvier 2023.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>45&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:55% 54%">
+  <picture>
+    <img src="/assets/images/fast-chambre-1168.webp" srcset="/assets/images/fast-chambre-480.webp 480w, /assets/images/fast-chambre-640.webp 640w, /assets/images/fast-chambre-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="La suite parentale : le mur en chêne réunit lit, niches et rangements" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-photo p-photo--1" style="--cadrage:44% 50%">
+  <picture>
+    <img src="/assets/images/fast-axo-1280.webp" srcset="/assets/images/fast-axo-480.webp 480w, /assets/images/fast-axo-640.webp 640w, /assets/images/fast-axo-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 18vw" alt="Axonométrie de la suite parentale et de son mur en chêne" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-bepu" data-type="realisation" data-statut="termine" data-sp="118">
+      <summary class="p-ligne">
+        <span class="p-code">208_BEPU</span>
+        <span class="p-titre">Transformation d&#39;un appartement dans les vignes</span>
+        <span class="p-commune">Pully</span>
+        <span class="p-annees">2022</span>
+        <span class="p-sp">118&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une cuisine ouverte et du mobilier en chêne. Fin de chantier le 28 avril 2022.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP + SEP</dt><dd>118&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:52% 43%">
+  <picture>
+    <img src="/assets/images/bepu-sejour-1168.webp" srcset="/assets/images/bepu-sejour-480.webp 480w, /assets/images/bepu-sejour-640.webp 640w, /assets/images/bepu-sejour-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Séjour et meubles en chêne de l&#39;appartement de Pully" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-utt" data-type="realisation" data-statut="termine" data-sp="2690">
+      <summary class="p-ligne">
+        <span class="p-code">999_UTT</span>
+        <span class="p-titre">Extension d&#39;un bâtiment industriel</span>
+        <span class="p-commune">Yverdon-les-Bains</span>
+        <span class="p-annees">2021</span>
+        <span class="p-sp">2 690&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une tour en bois préfabriqué avec monte-charge et quai de livraison.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>2 690&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>9 880&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:50% 58%">
+  <picture>
+    <img src="/assets/images/utt-tour-1168.webp" srcset="/assets/images/utt-tour-480.webp 480w, /assets/images/utt-tour-640.webp 640w, /assets/images/utt-tour-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="La tour en bois de l&#39;extension industrielle, bardage gris" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-poch" data-type="concours" data-statut="termine" data-sp="3350">
+      <summary class="p-ligne">
+        <span class="p-code">207_POCH</span>
+        <span class="p-titre">Concours : agrandissement de l&#39;EMS Foyer Pierre-Olivier</span>
+        <span class="p-commune">Chamoson</span>
+        <span class="p-annees">2021</span>
+        <span class="p-sp">3 350&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Une extension en bois préfabriqué pour l&#39;établissement médico-social.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Fondation Foyer Pierre-Olivier</dd></div>
+            <div><dt>SP</dt><dd>3 350&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>9 130&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,-29.1 127.6,4.2 70.0,37.4 12.4,4.2"/><polygon class="c-g" points="12.4,4.2 70.0,37.4 70.0,104.0 12.4,70.7"/><polygon class="c-d" points="70.0,37.4 127.6,4.2 127.6,70.7 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 3 350 m² · 57,9 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-imba" data-type="realisation" data-statut="termine" data-sp="735">
+      <summary class="p-ligne">
+        <span class="p-code">206_IMBA</span>
+        <span class="p-titre">Rénovation d&#39;un immeuble d&#39;habitation</span>
+        <span class="p-commune">Clarens</span>
+        <span class="p-annees">2021</span>
+        <span class="p-sp">735&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>L&#39;immeuble de 1934 passe de cinq à six logements.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>735&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>2 610&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,41.6 97.0,57.2 70.0,72.8 43.0,57.2"/><polygon class="c-g" points="43.0,57.2 70.0,72.8 70.0,104.0 43.0,88.4"/><polygon class="c-d" points="70.0,72.8 97.0,57.2 97.0,88.4 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 735 m² · 27,1 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-ver" data-type="realisation" data-statut="termine" data-sp="394">
+      <summary class="p-ligne">
+        <span class="p-code">999_VER</span>
+        <span class="p-titre">Transformation et réaffectation de la villa Vermont</span>
+        <span class="p-commune">Genève</span>
+        <span class="p-annees">2019</span>
+        <span class="p-sp">394&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>La villa devient un point d&#39;accueil pour les personnes démunies : douches, soins, accueil.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Ville de Genève</dd></div>
+            <div><dt>SP</dt><dd>394&nbsp;m²</dd></div>
+            <div><dt>VB</dt><dd>1 165&nbsp;m³</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:43% 44%">
+  <picture>
+    <img src="/assets/images/ver-villa-1168.webp" srcset="/assets/images/ver-villa-480.webp 480w, /assets/images/ver-villa-640.webp 640w, /assets/images/ver-villa-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="La villa Vermont à Genève, volets verts et grand saule" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-ajne" data-type="concours" data-statut="termine" data-sp="1200">
+      <summary class="p-ligne">
+        <span class="p-code">203_AJNE</span>
+        <span class="p-titre">Concours : école des Sablons transformée en auberge de jeunesse</span>
+        <span class="p-commune">Neuchâtel</span>
+        <span class="p-annees">2019</span>
+        <span class="p-sp">1 200&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>Un nouveau volume d&#39;entrée en bois accueille les voyageurs dans l&#39;ancienne école.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Ville de Neuchâtel</dd></div>
+            <div><dt>SP</dt><dd>1 200&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media">
+          <figure class="media p-photo p-photo--0" style="--cadrage:54% 48%">
+  <picture>
+    <img src="/assets/images/ajne-rendu-1168.webp" srcset="/assets/images/ajne-rendu-480.webp 480w, /assets/images/ajne-rendu-640.webp 640w, /assets/images/ajne-rendu-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Image du concours de l&#39;auberge de jeunesse, hall avec voyageurs" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+      </div>
+    </details><details class="p-fiche" id="p-chav" data-type="realisation" data-statut="termine" data-sp="120">
+      <summary class="p-ligne">
+        <span class="p-code">201_CHAV</span>
+        <span class="p-titre">Transformation d&#39;un chalet familial</span>
+        <span class="p-commune">Les Avants</span>
+        <span class="p-annees">2019</span>
+        <span class="p-sp">120&nbsp;m²</span>
+        <span class="p-plus" aria-hidden="true"></span>
+      </summary>
+      <div class="p-corps">
+        <div class="p-corps-texte">
+          <p>La façade en tavillon est conservée ; l&#39;intérieur du chalet est entièrement réorganisé pour la famille.</p>
+          <dl class="p-donnees">
+            <div><dt>Maître d&#39;ouvrage</dt><dd>Maître d&#39;ouvrage privé</dd></div>
+            <div><dt>SP</dt><dd>env. 120&nbsp;m²</dd></div>
+            <div><dt>Statut</dt><dd>Terminé</dd></div>
+          </dl>
+        </div>
+        <div class="p-corps-media p-corps-media--cube">
+          <figure class="p-cube" data-visuel><svg class="fiche-cube" viewBox="0 0 140 112" aria-hidden="true" data-fx="trace"><polygon class="c-h" points="70.0,78.8 80.9,85.1 70.0,91.4 59.1,85.1"/><polygon class="c-g" points="59.1,85.1 70.0,91.4 70.0,104.0 59.1,97.7"/><polygon class="c-d" points="70.0,91.4 80.9,85.1 80.9,97.7 70.0,104.0"/><path d="M8 108 H132" class="c-sol"/></svg><figcaption>Base à l&#39;échelle : 120 m² · 11 m de côté</figcaption></figure>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="p-dessins fond-carton" id="dessins">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Le trait du bureau.</h2>
+    <p class="p-dessins-texte" data-anime>Plans, coupes et façades au trait rouge sur fond gris : les dessins accompagnent chaque projet, du concours au chantier.</p>
+    <div class="p-dessins-grille" data-anime="cascade">
+      <figure class="media p-dessin" style="--cadrage:53% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dessin-situation-960.webp" srcset="/assets/images/dessin-situation-480.webp 480w, /assets/images/dessin-situation-640.webp 640w, /assets/images/dessin-situation-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Plan de situation : un volume orange posé dans la pente, courbes de niveau" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-dessin" style="--cadrage:42% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dessin-coupe-960.webp" srcset="/assets/images/dessin-coupe-480.webp 480w, /assets/images/dessin-coupe-640.webp 640w, /assets/images/dessin-coupe-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Coupe d&#39;une maison dans le terrain, arbres dessinés de part et d&#39;autre" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-dessin" style="--cadrage:51% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dessin-facade-960.webp" srcset="/assets/images/dessin-facade-480.webp 480w, /assets/images/dessin-facade-640.webp 640w, /assets/images/dessin-facade-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Façade sud d&#39;un bâtiment scolaire, trait rouge" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media p-dessin" style="--cadrage:44% 42%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dessin-plan-960.webp" srcset="/assets/images/dessin-plan-480.webp 480w, /assets/images/dessin-plan-640.webp 640w, /assets/images/dessin-plan-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Plan d&#39;implantation d&#39;un bâtiment en équerre" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <h2 data-anime="lignes">Votre projet n&#39;est pas dans la liste ?</h2>
+  <p data-anime>Une transformation, un assainissement, un concours : écrivez au bureau.</p>
+  <p data-anime><a href="/contact#ecrire" class="bouton" data-libelle="Contact">Écrire au bureau</a></p>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Antonuccio Wieland Architectes" width="147" height="30" loading="lazy">
+      <p>Antonuccio Wieland Architectes EPFL SIA Sàrl<br>Place de l&#39;Ancien-Port 2, 1800 Vevey</p>
+      <p><a href="mailto:info@aw-ar.ch">info@aw-ar.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Appeler</p>
+      <p>Alyssa Antonuccio<br><a href="tel:+41799134336">+41 79 913 43 36</a></p>
+      <p>Fabian Wieland<br><a href="tel:+41795781845">+41 79 578 18 45</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets" aria-current="page">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Le bureau</p>
+      <ul>
+        <li><a href="https://www.instagram.com/antonucciowieland" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.piloti-sia.ch" target="_blank" rel="noopener">PILOTI</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>IDE CHE-176.143.744 TVA</p><p>Maquette de démonstration : formulaire simulé, rien n&#39;est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41799134336">Appeler</a>
+  <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+</div>
+</body>
+</html>

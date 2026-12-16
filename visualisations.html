@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visualisations d&#39;architecture · Antonuccio Wieland Architectes</title>
+<meta name="description" content="Les images de projets que le bureau réalise pour d&#39;autres architectes : concours, permis, présentations.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://antonuccio-wieland-maquette.vercel.app/visualisations">
+<style>:root{--fond:#F2F1ED;--texte:#1B1C1A;--voile-fond:#1B1C1A;--ouverture-fond:#1B1C1A;--menu-fond:#1B1C1A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Epilogue';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Epilogue secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F1ED">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antonuccio Wieland Architectes">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Visualisations d&#39;architecture · Antonuccio Wieland Architectes">
+<meta property="og:description" content="Les images de projets que le bureau réalise pour d&#39;autres architectes : concours, permis, présentations.">
+<meta property="og:url" content="https://antonuccio-wieland-maquette.vercel.app/visualisations">
+<meta property="og:image" content="https://antonuccio-wieland-maquette.vercel.app/assets/partage/visualisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Visualisation d&#39;une façade en bois au crépuscule réalisée par le bureau">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Antonuccio Wieland Architectes EPFL SIA Sàrl","url":"https://antonuccio-wieland-maquette.vercel.app/","email":"info@aw-ar.ch","telephone":"+41799134336","address":{"@type":"PostalAddress","streetAddress":"Place de l'Ancien-Port 2","postalCode":"1800","addressLocality":"Vevey","addressCountry":"CH"},"founder":[{"@type":"Person","name":"Alyssa Antonuccio"},{"@type":"Person","name":"Fabian Wieland"}],"foundingDate":"2022-01-01","taxID":"CHE-176.143.744","sameAs":["https://www.instagram.com/antonucciowieland"],"description":"Bureau d'architecture à Vevey : étude, développement et réalisation de projets et de concours d'architecture, visualisations."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="118" height="24"><span data-voile-libelle>Visualisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="196" height="40" data-ouverture-objet>
+  <p class="ouverture-nom">Antonuccio Wieland Architectes</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Architectes EPFL SIA · Vevey</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Antonuccio Wieland Architectes" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="108" height="22">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations" aria-current="page">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets">Projets</a></li><li style="--i:2"><a href="/bureau" class="menu-lien" data-libelle="Le bureau">Le bureau</a></li><li style="--i:3"><a href="/visualisations" class="menu-lien" data-libelle="Visualisations" aria-current="page">Visualisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+41799134336">Appeler +41 79 913 43 36</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="v-ouv" id="debut">
+  <figure class="media v-ouv-media" data-prioritaire data-iris-centre data-effet="visionneuse-tuiles" style="--cadrage:53% 50%;--cadrage-mobile:50% 63%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/viz-03-mobile-640.webp 640w, /assets/images/viz-03-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/viz-03-1280.webp" srcset="/assets/images/viz-03-640.webp 640w, /assets/images/viz-03-1280.webp 1280w, /assets/images/viz-03-1920.webp 1920w" sizes="100vw" alt="Visualisation : façade en bois au crépuscule" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="v-ouv-panneau conteneur">
+    <div class="v-ouv-texte">
+      <p class="surtitre">Visualisations</p>
+      <h1 data-anime="lignes">Des images pour les projets des autres.</h1>
+      <p class="masque-ecran-bas">Concours, mise à l&#39;enquête, présentation à une commune : le bureau réalise les visualisations de projets dessinés par d&#39;autres architectes.</p>
+      <p class="v-actions"><a href="/contact?type=visualisation#ecrire" class="bouton" data-libelle="Contact" data-action-principale>Demander une visualisation</a><span data-info-cle class="v-info">11 mandats, du Valais à Fribourg</span></p>
+    </div>
+  </div>
+</section>
+<section class="v-pour conteneur" id="pour-qui">
+  <div class="v-pour-tete">
+    <h2 data-anime="lignes">Pour qui</h2>
+    <p data-anime>Les images de cette page ont été réalisées pour ces projets :</p>
+  </div>
+  <ol class="v-liste" data-anime="cascade">
+    <li><span class="v-code">301_MOR-DUBA</span><span class="v-titre">Construction d&#39;une maison<span class="v-lieu">, Grimisuat</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">302_MOR-CAT</span><span class="v-titre">Agrandissement d&#39;un logement<span class="v-lieu">, Sion</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">303_MOR-CHAB</span><span class="v-titre">Assainissement du château<span class="v-lieu">, Bulle</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">305_MOR-FRID</span><span class="v-titre">Maison<span class="v-lieu">, Les Agettes</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">312_MOR-POSA</span><span class="v-titre">HES-SO Valais-Wallis, campus Pôle Santé<span class="v-lieu">, Sion</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">314_NB-NEI</span><span class="v-titre">École et aménagements extérieurs<span class="v-lieu">, Neirivue</span></span><span class="v-pour-qui">Nazario Branca Architectes</span></li><li><span class="v-code">318_DS-VAL</span><span class="v-titre">Maison de six logements<span class="v-lieu">, Valeyres-sous-Rances</span></span><span class="v-pour-qui">Mandat privé</span></li><li><span class="v-code">321_MOR-SILO</span><span class="v-titre">Transformation du silo des Moulins<span class="v-lieu">, Sion</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">323_MOR-SAIL</span><span class="v-titre">Nurserie, crèche et UAPE<span class="v-lieu">, Saillon</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">327_MOR-ASCO</span><span class="v-titre">Centre de compétence de l&#39;Agroscope<span class="v-lieu">, Conthey</span></span><span class="v-pour-qui">MOR&amp; Architectes</span></li><li><span class="v-code">300_PRI</span><span class="v-titre">Mandat privé</span><span class="v-pour-qui">Mandat privé</span></li>
+  </ol>
+</section>
+<section class="v-galerie fond-graphite" id="galerie">
+  <div class="conteneur">
+    <div class="v-galerie-tete">
+      <h2 data-anime="lignes">Douze images</h2>
+      <p data-anime class="v-aide">Touchez une image pour l&#39;ouvrir en grand.</p>
+    </div>
+    <ul class="v-grille" data-anime="cascade">
+      <li class="v-item"><a href="#image-1" id="image-1" class="v-lien" data-visionneuse="0" data-sans-transition aria-label="Visualisation : pré alpin, maison en bois clair et moutons"><figure class="media v-vignette" style="--cadrage:57% 50%">
+  <picture>
+    <img src="/assets/images/viz-01-960.webp" srcset="/assets/images/viz-01-480.webp 480w, /assets/images/viz-01-640.webp 640w, /assets/images/viz-01-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : pré alpin, maison en bois clair et moutons" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-2" id="image-2" class="v-lien" data-visionneuse="1" data-sans-transition aria-label="Visualisation : salle de restaurant sous un plafond en béton"><figure class="media v-vignette" style="--cadrage:60% 52%">
+  <picture>
+    <img src="/assets/images/viz-02-960.webp" srcset="/assets/images/viz-02-480.webp 480w, /assets/images/viz-02-640.webp 640w, /assets/images/viz-02-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : salle de restaurant sous un plafond en béton" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-3" id="image-3" class="v-lien" data-visionneuse="2" data-sans-transition aria-label="Visualisation : maison de village dans un pré"><figure class="media v-vignette" style="--cadrage:47% 53%">
+  <picture>
+    <img src="/assets/images/viz-04-960.webp" srcset="/assets/images/viz-04-480.webp 480w, /assets/images/viz-04-640.webp 640w, /assets/images/viz-04-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : maison de village dans un pré" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-4" id="image-4" class="v-lien" data-visionneuse="3" data-sans-transition aria-label="Visualisation : séjour sous une charpente en bois"><figure class="media v-vignette" style="--cadrage:56% 50%">
+  <picture>
+    <img src="/assets/images/viz-05-960.webp" srcset="/assets/images/viz-05-480.webp 480w, /assets/images/viz-05-640.webp 640w, /assets/images/viz-05-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : séjour sous une charpente en bois" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-5" id="image-5" class="v-lien" data-visionneuse="4" data-sans-transition aria-label="Visualisation : hall lumineux d’un campus"><figure class="media v-vignette" style="--cadrage:50% 48%">
+  <picture>
+    <img src="/assets/images/viz-06-960.webp" srcset="/assets/images/viz-06-480.webp 480w, /assets/images/viz-06-640.webp 640w, /assets/images/viz-06-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : hall lumineux d’un campus" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-6" id="image-6" class="v-lien" data-visionneuse="5" data-sans-transition aria-label="Visualisation : maison familiale au milieu des vignes"><figure class="media v-vignette" style="--cadrage:58% 50%">
+  <picture>
+    <img src="/assets/images/viz-07-960.webp" srcset="/assets/images/viz-07-480.webp 480w, /assets/images/viz-07-640.webp 640w, /assets/images/viz-07-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : maison familiale au milieu des vignes" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-7" id="image-7" class="v-lien" data-visionneuse="6" data-sans-transition aria-label="Visualisation : grand volume sous charpente avec escalier"><figure class="media v-vignette" style="--cadrage:55% 50%">
+  <picture>
+    <img src="/assets/images/viz-08-960.webp" srcset="/assets/images/viz-08-480.webp 480w, /assets/images/viz-08-640.webp 640w, /assets/images/viz-08-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : grand volume sous charpente avec escalier" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-8" id="image-8" class="v-lien" data-visionneuse="7" data-sans-transition aria-label="Visualisation : école claire et son préau"><figure class="media v-vignette" style="--cadrage:49% 72%">
+  <picture>
+    <img src="/assets/images/viz-09-960.webp" srcset="/assets/images/viz-09-480.webp 480w, /assets/images/viz-09-640.webp 640w, /assets/images/viz-09-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : école claire et son préau" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-9" id="image-9" class="v-lien" data-visionneuse="8" data-sans-transition aria-label="Visualisation : salle de crèche en bois"><figure class="media v-vignette" style="--cadrage:49% 50%">
+  <picture>
+    <img src="/assets/images/viz-10-960.webp" srcset="/assets/images/viz-10-480.webp 480w, /assets/images/viz-10-640.webp 640w, /assets/images/viz-10-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : salle de crèche en bois" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-10" id="image-10" class="v-lien" data-visionneuse="9" data-sans-transition aria-label="Visualisation : village, église et prairie"><figure class="media v-vignette" style="--cadrage:36% 50%">
+  <picture>
+    <img src="/assets/images/viz-11-960.webp" srcset="/assets/images/viz-11-480.webp 480w, /assets/images/viz-11-640.webp 640w, /assets/images/viz-11-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : village, église et prairie" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-11" id="image-11" class="v-lien" data-visionneuse="10" data-sans-transition aria-label="Visualisation : intérieur aux arcades rose pâle"><figure class="media v-vignette" style="--cadrage:37% 50%">
+  <picture>
+    <img src="/assets/images/viz-12-960.webp" srcset="/assets/images/viz-12-480.webp 480w, /assets/images/viz-12-640.webp 640w, /assets/images/viz-12-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : intérieur aux arcades rose pâle" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="v-item"><a href="#image-12" id="image-12" class="v-lien" data-visionneuse="11" data-sans-transition aria-label="Visualisation : façade en bois au crépuscule"><figure class="media v-vignette" style="--cadrage:53% 50%;--cadrage-mobile:50% 63%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/viz-03-mobile-640.webp 640w, /assets/images/viz-03-mobile-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 30vw">
+    <img src="/assets/images/viz-03-1280.webp" srcset="/assets/images/viz-03-640.webp 640w, /assets/images/viz-03-1280.webp 1280w, /assets/images/viz-03-1920.webp 1920w" sizes="(max-width: 760px) 50vw, 30vw" alt="Visualisation : façade en bois au crépuscule" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li>
+    </ul>
+  </div>
+  <div class="visionneuse" data-visionneuse-fenetre data-recouvrement role="dialog" aria-modal="true" aria-label="Douze images" hidden>
+    <figure class="visionneuse-cadre" data-vis-cadre><figcaption data-vis-legende></figcaption></figure>
+    <button type="button" class="vis-b vis-prec" data-vis="-1" aria-label="Image précédente">←</button>
+    <button type="button" class="vis-b vis-suiv" data-vis="1" aria-label="Image suivante">→</button>
+    <button type="button" class="vis-b vis-fermer" data-vis-fermer aria-label="Fermer">×</button>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <h2 data-anime="lignes">Une image pour votre concours ?</h2>
+  <p data-anime>Envoyez les plans et l&#39;échéance : le bureau vous répond.</p>
+  <p data-anime><a href="/contact?type=visualisation#ecrire" class="bouton" data-libelle="Contact">Demander une visualisation</a></p>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Antonuccio Wieland Architectes" width="147" height="30" loading="lazy">
+      <p>Antonuccio Wieland Architectes EPFL SIA Sàrl<br>Place de l&#39;Ancien-Port 2, 1800 Vevey</p>
+      <p><a href="mailto:info@aw-ar.ch">info@aw-ar.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Appeler</p>
+      <p>Alyssa Antonuccio<br><a href="tel:+41799134336">+41 79 913 43 36</a></p>
+      <p>Fabian Wieland<br><a href="tel:+41795781845">+41 79 578 18 45</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations" aria-current="page">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Le bureau</p>
+      <ul>
+        <li><a href="https://www.instagram.com/antonucciowieland" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.piloti-sia.ch" target="_blank" rel="noopener">PILOTI</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>IDE CHE-176.143.744 TVA</p><p>Maquette de démonstration : formulaire simulé, rien n&#39;est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41799134336">Appeler</a>
+  <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+</div>
+</body>
+</html>

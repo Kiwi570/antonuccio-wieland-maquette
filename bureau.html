@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le bureau · Antonuccio Wieland Architectes</title>
+<meta name="description" content="Alyssa Antonuccio et Fabian Wieland, architectes EPFL, et leur équipe à Vevey : compétences, formations et histoire du bureau.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://antonuccio-wieland-maquette.vercel.app/bureau">
+<style>:root{--fond:#F2F1ED;--texte:#1B1C1A;--voile-fond:#1B1C1A;--ouverture-fond:#1B1C1A;--menu-fond:#1B1C1A}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/epilogue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Epilogue';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Epilogue secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Red Hat Text secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F2F1ED">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antonuccio Wieland Architectes">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le bureau · Antonuccio Wieland Architectes">
+<meta property="og:description" content="Alyssa Antonuccio et Fabian Wieland, architectes EPFL, et leur équipe à Vevey : compétences, formations et histoire du bureau.">
+<meta property="og:url" content="https://antonuccio-wieland-maquette.vercel.app/bureau">
+<meta property="og:image" content="https://antonuccio-wieland-maquette.vercel.app/assets/partage/bureau-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alyssa Antonuccio et Fabian Wieland, associés du bureau">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Antonuccio Wieland Architectes EPFL SIA Sàrl","url":"https://antonuccio-wieland-maquette.vercel.app/","email":"info@aw-ar.ch","telephone":"+41799134336","address":{"@type":"PostalAddress","streetAddress":"Place de l'Ancien-Port 2","postalCode":"1800","addressLocality":"Vevey","addressCountry":"CH"},"founder":[{"@type":"Person","name":"Alyssa Antonuccio"},{"@type":"Person","name":"Fabian Wieland"}],"foundingDate":"2022-01-01","taxID":"CHE-176.143.744","sameAs":["https://www.instagram.com/antonucciowieland"],"description":"Bureau d'architecture à Vevey : étude, développement et réalisation de projets et de concours d'architecture, visualisations."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="118" height="24"><span data-voile-libelle>Le bureau</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="196" height="40" data-ouverture-objet>
+  <p class="ouverture-nom">Antonuccio Wieland Architectes</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Architectes EPFL SIA · Vevey</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Antonuccio Wieland Architectes" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="108" height="22">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau" aria-current="page">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/projets" class="menu-lien" data-libelle="Projets">Projets</a></li><li style="--i:2"><a href="/bureau" class="menu-lien" data-libelle="Le bureau" aria-current="page">Le bureau</a></li><li style="--i:3"><a href="/visualisations" class="menu-lien" data-libelle="Visualisations">Visualisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+41799134336">Appeler +41 79 913 43 36</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="b-ouv conteneur" id="debut">
+  <div class="b-ouv-texte">
+    <p class="surtitre">Le bureau</p>
+    <h1 data-anime="lignes">Antonuccio Wieland, depuis 2022 à Vevey.</h1>
+    <p class="masque-ecran-bas">Alyssa Antonuccio et Fabian Wieland, architectes EPFL, ont créé le bureau le 1er janvier 2022. Ils travaillent aujourd&#39;hui à quatre, Place de l&#39;Ancien-Port 2.</p>
+    <p class="b-actions"><a href="/contact#ecrire" class="bouton" data-libelle="Contact" data-action-principale>Parler de votre projet</a><span data-info-cle class="b-info">Architectes EPFL SIA · Sàrl</span></p>
+  </div>
+  <figure class="media b-ouv-media" data-prioritaire data-iris-centre data-effet="volet-portrait" style="--cadrage:50% 34%;--cadrage-mobile:50% 34%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/associes-mobile-640.webp 640w, /assets/images/associes-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/associes-784.webp" srcset="/assets/images/associes-480.webp 480w, /assets/images/associes-640.webp 640w, /assets/images/associes-784.webp 784w" sizes="(max-width: 760px) 100vw, 55vw" alt="Alyssa Antonuccio et Fabian Wieland" width="784" height="784" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="b-associes conteneur" id="associes">
+  <div class="b-duo" data-anime="cascade">
+    <article class="b-carte">
+      <p class="b-carte-role">Architecte EPFL, estimatrice ECA</p>
+      <h2>Alyssa Antonuccio</h2>
+      <p>Tenace et minutieuse, elle tient au dialogue avec les maîtres d&#39;ouvrage.</p>
+      <p><a class="b-tel" href="tel:+41799134336">+41 79 913 43 36</a></p>
+    </article><article class="b-carte">
+      <p class="b-carte-role">Architecte EPFL, SIA REG-A</p>
+      <h2>Fabian Wieland</h2>
+      <p>Créatif et pragmatique. Expert en marchés publics SIA et analyste à l&#39;Observatoire des marchés publics romands.</p>
+      <p><a class="b-tel" href="tel:+41795781845">+41 79 578 18 45</a></p>
+    </article>
+  </div>
+  <div class="b-equipe">
+    <figure class="media b-equipe-media" data-fx="parallaxe" style="--cadrage:50% 35%;aspect-ratio:16 / 10">
+  <picture>
+    <img src="/assets/images/associes-travail-1168.webp" srcset="/assets/images/associes-travail-480.webp 480w, /assets/images/associes-travail-640.webp 640w, /assets/images/associes-travail-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Les deux associés au travail dans le bureau" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h3 data-anime>L&#39;équipe</h3>
+      <ul class="b-liste" data-anime="cascade"><li>Elena Brusseleers, architecte ULB, depuis septembre 2024</li><li>Amandine Chessex, architecte ETHZ, depuis février 2024</li></ul>
+    </div>
+  </div>
+</section>
+<section class="b-metier fond-carton" id="metier">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce que le bureau fait</h2>
+    <div class="b-metier-grille" data-anime="cascade">
+      <article><figure class="media b-metier-media" style="--cadrage:51% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/maquette-reelle-1168.webp" srcset="/assets/images/maquette-reelle-480.webp 480w, /assets/images/maquette-reelle-640.webp 640w, /assets/images/maquette-reelle-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 25vw" alt="Maquette d&#39;étude d&#39;une maison posée sur un socle orange" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Étude de faisabilité</h3><p>Ce que permettent la parcelle, le bâtiment existant et le règlement, avant de dessiner.</p></article>
+      <article><figure class="media b-metier-media b-metier-dessin" style="--cadrage:42% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/dessin-coupe-960.webp" srcset="/assets/images/dessin-coupe-480.webp 480w, /assets/images/dessin-coupe-640.webp 640w, /assets/images/dessin-coupe-960.webp 960w" sizes="(max-width: 760px) 100vw, 25vw" alt="Coupe d&#39;une maison dans le terrain, arbres dessinés de part et d&#39;autre" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Projets et concours</h3><p>Du croquis au dossier de mise à l&#39;enquête, et des concours publics souvent menés avec d&#39;autres bureaux.</p></article>
+      <article><figure class="media b-metier-media" style="--cadrage:52% 47%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/chantier-demolition-1168.webp" srcset="/assets/images/chantier-demolition-480.webp 480w, /assets/images/chantier-demolition-640.webp 640w, /assets/images/chantier-demolition-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 25vw" alt="Démolition intérieure pendant un chantier de transformation" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Exécution et direction de chantier</h3><p>Plans d&#39;exécution, appels d&#39;offres, suivi des entreprises jusqu&#39;à la réception.</p></article>
+      <article><figure class="media b-metier-media" style="--cadrage:56% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/viz-05-960.webp" srcset="/assets/images/viz-05-480.webp 480w, /assets/images/viz-05-640.webp 640w, /assets/images/viz-05-960.webp 960w" sizes="(max-width: 760px) 100vw, 25vw" alt="Visualisation : séjour sous une charpente en bois" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><h3>Visualisations</h3><p>Des images de projet pour convaincre un jury, une commune ou un voisinage.</p></article>
+    </div>
+    <div class="b-formations">
+      <h3 data-anime>Formations complémentaires</h3>
+      <ul data-anime="cascade"><li>CRB : organisation de projet et planification financière</li><li>CEB : estimation des bâtiments et monuments historiques</li><li>SIA : marchés publics de service et restauration énergétique</li></ul>
+    </div>
+  </div>
+</section>
+<section class="b-matieres conteneur" id="matieres">
+  <figure class="media b-matieres-media" data-anime="rideau" style="--cadrage:41% 38%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/buga-comptoir-784.webp" srcset="/assets/images/buga-comptoir-480.webp 480w, /assets/images/buga-comptoir-640.webp 640w, /assets/images/buga-comptoir-784.webp 784w" sizes="(max-width: 760px) 100vw, 40vw" alt="Comptoir en bois perforé du Buffet de la Gare" width="784" height="784" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div>
+    <h2 data-anime="lignes">Des matières qui reviennent</h2>
+    <p data-anime>Mélèze à Vérossaz, chêne à Montreux et à Pully, bois brûlé à Liddes, tavillon conservé aux Avants : le bois revient d&#39;un projet à l&#39;autre.</p>
+  </div>
+</section>
+<section class="b-histoire fond-graphite" id="histoire">
+  <div class="conteneur b-histoire-grille">
+    <div>
+      <h2 data-anime="lignes">Quatre ans, deux adresses</h2>
+      <figure class="demenagement" data-visuel>
+        <svg viewBox="0 0 360 200" role="img" aria-label="Schéma de Vevey : le bureau passe de la rue du Centre à la Place de l&#39;Ancien-Port">
+          <path class="dm-lac" d="M0 150 C 90 160 200 168 360 156 L 360 200 L 0 200 Z"/>
+          <path class="dm-chemin" d="M96 70 C 120 120 190 126 238 132" />
+          <circle class="dm-lieu" cx="96" cy="70" r="6"/><circle class="dm-lieu" cx="238" cy="132" r="6"/>
+          <circle class="dm-point" r="9" cx="96" cy="70" data-effet="demenagement"/>
+          <text x="96" y="50" text-anchor="middle">Rue du Centre 14</text>
+          <text x="238" y="112" text-anchor="middle">Place de l&#39;Ancien-Port 2</text>
+        </svg>
+        <figcaption>Schéma, sans échelle</figcaption>
+      </figure>
+    </div>
+    <ol class="b-frise" data-anime="cascade">
+      <li><p class="b-date">1er janvier 2022</p><p>Création d&#39;Antonuccio Wieland Architectes Sàrl.</p></li><li><p class="b-date">20 juin 2022</p><p>Mise en ligne du site du bureau.</p></li><li><p class="b-date">1er novembre 2023</p><p>Installation rue du Centre 14, à Vevey.</p></li><li><p class="b-date">1er février 2024</p><p>Arrivée d&#39;Amandine Chessex.</p></li><li><p class="b-date">1er septembre 2024</p><p>Arrivée d&#39;Elena Brusseleers.</p></li><li><p class="b-date">1er janvier 2025</p><p>Nouveaux locaux, Place de l&#39;Ancien-Port 2.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="fin-courte conteneur" id="fin">
+  <h2 data-anime="lignes">Rencontrer le bureau</h2>
+  <p data-anime>Un premier échange permet de voir si l&#39;étude de faisabilité est utile.</p>
+  <p data-anime><a href="/contact#ecrire" class="bouton" data-libelle="Contact">Prendre contact</a></p>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="Antonuccio Wieland Architectes" width="147" height="30" loading="lazy">
+      <p>Antonuccio Wieland Architectes EPFL SIA Sàrl<br>Place de l&#39;Ancien-Port 2, 1800 Vevey</p>
+      <p><a href="mailto:info@aw-ar.ch">info@aw-ar.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Appeler</p>
+      <p>Alyssa Antonuccio<br><a href="tel:+41799134336">+41 79 913 43 36</a></p>
+      <p>Fabian Wieland<br><a href="tel:+41795781845">+41 79 578 18 45</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/projets" data-libelle="Projets">Projets</a></li><li><a href="/bureau" data-libelle="Le bureau" aria-current="page">Le bureau</a></li><li><a href="/visualisations" data-libelle="Visualisations">Visualisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Le bureau</p>
+      <ul>
+        <li><a href="https://www.instagram.com/antonucciowieland" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.piloti-sia.ch" target="_blank" rel="noopener">PILOTI</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>IDE CHE-176.143.744 TVA</p><p>Maquette de démonstration : formulaire simulé, rien n&#39;est envoyé.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41799134336">Appeler</a>
+  <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Parler de votre projet</a>
+</div>
+</body>
+</html>

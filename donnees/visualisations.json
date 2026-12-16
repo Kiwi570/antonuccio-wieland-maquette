@@ -1,0 +1,13 @@
+[
+  { "code": "301_MOR-DUBA", "titre": "Construction d'une maison", "lieu": "Grimisuat", "pour": "MOR& Architectes" },
+  { "code": "302_MOR-CAT", "titre": "Agrandissement d'un logement", "lieu": "Sion", "pour": "MOR& Architectes" },
+  { "code": "303_MOR-CHAB", "titre": "Assainissement du château", "lieu": "Bulle", "pour": "MOR& Architectes" },
+  { "code": "305_MOR-FRID", "titre": "Maison", "lieu": "Les Agettes", "pour": "MOR& Architectes" },
+  { "code": "312_MOR-POSA", "titre": "HES-SO Valais-Wallis, campus Pôle Santé", "lieu": "Sion", "pour": "MOR& Architectes" },
+  { "code": "314_NB-NEI", "titre": "École et aménagements extérieurs", "lieu": "Neirivue", "pour": "Nazario Branca Architectes" },
+  { "code": "318_DS-VAL", "titre": "Maison de six logements", "lieu": "Valeyres-sous-Rances", "pour": "Mandat privé" },
+  { "code": "321_MOR-SILO", "titre": "Transformation du silo des Moulins", "lieu": "Sion", "pour": "MOR& Architectes" },
+  { "code": "323_MOR-SAIL", "titre": "Nurserie, crèche et UAPE", "lieu": "Saillon", "pour": "MOR& Architectes" },
+  { "code": "327_MOR-ASCO", "titre": "Centre de compétence de l'Agroscope", "lieu": "Conthey", "pour": "MOR& Architectes" },
+  { "code": "300_PRI", "titre": "Mandat privé", "lieu": "", "pour": "Mandat privé" }
+]

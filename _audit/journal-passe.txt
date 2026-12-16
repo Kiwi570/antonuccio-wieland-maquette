@@ -1,0 +1,46 @@
+… fichiers
+  fait en 1 s
+… ouverture
+  fait en 32 s
+… mesures
+  15/234
+  42/234
+  73/234
+  96/234
+  125/234
+  155/234
+  177/234
+  205/234
+  234/234
+  fait en 273 s
+… mesures:balayage
+  fait en 47 s
+… films
+  fait en 131 s
+… bords
+  fait en 64 s
+… parcours:intro
+  fait en 58 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 100 s
+… parcours:hauteur
+  fait en 44 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 13 s
+… fluidite
+  fait en 179 s
+… mouvement
+  fait en 89 s
+… vitesse
+  fait en 15 s
+… captures
+  fait en 132 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 14 · Non lancé : 1
+Rapport : /home/claude/antonuccio-wieland-maquette/_audit/rapport/rapport.md (passe 20261216-185237-complet)

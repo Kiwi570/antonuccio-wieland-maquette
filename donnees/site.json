@@ -1,0 +1,15 @@
+{
+  "nom": "Antonuccio Wieland Architectes",
+  "adresse": "https://antonuccio-wieland-maquette.vercel.app",
+  "siteActuel": "www.aw-ar.ch",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "projets", "bureau", "visualisations", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "ecrire" },
+  "couleurs": { "fond": "#F2F1ED", "texte": "#1B1C1A", "voile": "#1B1C1A", "ouverture": "#1B1C1A", "menu": "#1B1C1A", "theme": "#F2F1ED" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "+41 79 913 43 36", "telephoneLien": "+41799134336", "email": "info@aw-ar.ch", "adresse": "Place de l'Ancien-Port 2, 1800 Vevey" },
+  "polices": ["/assets/fonts/epilogue.woff2"],
+  "imagePartage": "buga-facade-1280.webp",
+  "curseur": false
+}
